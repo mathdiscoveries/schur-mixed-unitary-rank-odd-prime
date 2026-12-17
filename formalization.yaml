@@ -113,12 +113,12 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Open GitHub issue (2026-12-07; unrefereed) constructing a 5-level graph Schur channel with Choi rank 3 and mixed-unitary rank 4 whose k-fold tensor powers give Choi rank r = 3^k and superlinear mixed-unitary rank N = 4^k = r^(log_3 4), below our quadratic family p^2 - 2p + 2."
-  - title: "ZS-M77: Gap-Constrained Mass Cycles, Unitary Flattening, and Mixed-Unitary Rank"
+  - title: "Gap-Constrained Mass Cycles, Unitary Flattening, and Mixed-Unitary Rank"
     authors:
       - "Kang Kyunglim"
     id: "ZS-M77"
     type: other
-    location: "https://github.com/search?q=ZS-M77+mixed-unitary+rank"
+    location: "https://github.com/KennyKang-git/zspin/blob/48396d2caf9ee43f5bd779ca15f65e92be405e9a/papers/02.%20Mathematical%20Spine%20%28M1%20-%20M78%29/ZS-M77_Gap-Constrained%20Mass%20Cycles%2C%20Unitary%20Flattening%2C%20and%20Mixed-Unitary%20Rank_v1_6.md"
     relationship: background
     author_endorsement: not-contacted
     note: "Preprint record (2026-12-05) constructing a non-Schur qutrit channel of Choi rank r = 5 with mixed-unitary rank N = 9 (2r - 1); by contrast, this package's C06 (manuscript Theorem 1) gives N = 17 at r = 5 and the quadratic family p^2 - 2p + 2 for all odd primes p."
