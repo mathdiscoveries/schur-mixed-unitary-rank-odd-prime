@@ -15,9 +15,17 @@ Proves unconditionally for every odd prime `p`:
    discrete Fourier basis `M_{t, d}`).
 3. `mubChannelMatrix_isCorrelation`, `mubChannelMatrix_rank_eq` (Choi rank `p`), and
    `mubChannelMatrix_opSys_rank_eq` (operator-system dimension `2p - 1`).
-4. `toroidal_atom_in_range_qFrame` (every toroidal atom of `Qᴴ Y Q` lies in `range Qᴴ`).
-5. `biunimodular_to_cyclicPRoot` & `admissible_atoms_finite` (Björck injection from
-   normalized bi-unimodular vectors into cyclic `p`-roots).
+4. `toroidal_atom_in_range_qFrame` (for all `p : ℕ`; every toroidal atom of `Qᴴ Y Q` lies
+   in `range Qᴴ`).
+5. `bjorckMap_is_cyclicPRoot` & `bjorckMap_injective_of_norm_one` (for all `p > 0`; Björck
+   injection from normalized bi-unimodular vectors into cyclic `p`-roots).
+
+Proves conditionally on the external finiteness hypothesis `CyclicPRootFinite p` (for all
+`p > 0`; discharged unconditionally at `p = 3` by `cyclicPRootFinite_three` in
+`SchurMixedUnitaryRank/Main.lean`, and established for every prime `p` by Haagerup,
+arXiv:0803.2629, Theorem 3.5):
+6. `admissible_atoms_finite` (finiteness of the admissible rank-1 correlation atoms
+   `x x^*` with `x ∈ 𝕋^{2p} ∩ range Qᴴ`).
 -/
 
 @[expose] public section

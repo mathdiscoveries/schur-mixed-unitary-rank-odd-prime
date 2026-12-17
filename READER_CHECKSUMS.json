@@ -11,24 +11,116 @@
       "summary": "reader checksum note added"
     },
     {
+      "path": "SchurMixedUnitaryRank/MubFourier.lean",
+      "source_sha256": "6a587850439fcfe09bc16752ebafcc742ae1b05b19dd3815115be15119f5e97d",
+      "source_lines": 2381,
+      "reader_sha256": "6a587850439fcfe09bc16752ebafcc742ae1b05b19dd3815115be15119f5e97d",
+      "reader_lines": 2381,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f250776ad3d160537a186abe0f5d62e75ef92512c8586c7ff11b8d9cf21ff5ad",
+      "dossier_code_sha256": "855f0efe40bf8105122ae832aa6c33849c82ef0953ab41d7f953815b2a12de0c",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          130,
+          false,
+          "mod_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          345,
+          false,
+          "mod_doc"
+        ],
+        [
+          823,
+          false,
+          "decl_doc"
+        ],
+        [
+          828,
+          false,
+          "decl_doc"
+        ],
+        [
+          1106,
+          false,
+          "decl_doc"
+        ],
+        [
+          1129,
+          false,
+          "decl_doc"
+        ],
+        [
+          1204,
+          false,
+          "mod_doc"
+        ],
+        [
+          1761,
+          false,
+          "mod_doc"
+        ],
+        [
+          1761,
+          false,
+          "decl_doc"
+        ],
+        [
+          1916,
+          false,
+          "decl_doc"
+        ],
+        [
+          1918,
+          false,
+          "decl_doc"
+        ],
+        [
+          2138,
+          false,
+          "decl_doc"
+        ],
+        [
+          2165,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "SchurMixedUnitaryRank/fidelity.json",
-      "source_sha256": "b3a1e40dd63df8397d2b8b0c26f03194c28a246f0af865516249bc5405ff0a7d",
-      "source_lines": 423,
-      "reader_sha256": "92a7e315c623fa3f2feef6dc5d3953041d2d1c14b0a6552a438333449f9be3d6",
-      "reader_lines": 358,
-      "summary": "standalone reader metadata export"
+      "source_sha256": "b5f14b78b1a3aeb9a8f9b9af3716dc12fd9dd52304f03fdda8abb4245042ad50",
+      "source_lines": 437,
+      "reader_sha256": "4628239894480cfab738bcf8c9b11eab7c7f21dcd1490b42a2b2da03b44d2453",
+      "reader_lines": 359,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "SchurMixedUnitaryRank/receipt.json",
-      "source_sha256": "3ce810f6bcdda774b95b68612ca286d2cfb89d73980c4a5ba0473d8e7c0700fb",
-      "source_lines": 1590,
-      "reader_sha256": "8ee416fb4caa2e1ed349f32ebf878e59f0416609d4dcb04d869f5f5e830e4f2c",
+      "source_sha256": "8db14269ace43adcbbd9a047a7d0995b2ceaad019102e51c5a1814665f9b6633",
+      "source_lines": 1604,
+      "reader_sha256": "e344375b78dce6ea4228089f7913b8dd06fa58d62cb31d7afa090c8c75ea6ce1",
       "reader_lines": 1446,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "41c281c62d76602dc3635f3d2c63f93bca03c3e2b326a1a30c93381829a748ee",
+      "source_sha256": "8491fab7a7ebda4a2db2252c60bea72a946908a14c96900bf3daa0f1b956992b",
       "source_lines": 269,
       "reader_sha256": "20058ad405f78bcc5d434c227b8e6d19a7743984c37a6b2400738a66a64a24e4",
       "reader_lines": 269,

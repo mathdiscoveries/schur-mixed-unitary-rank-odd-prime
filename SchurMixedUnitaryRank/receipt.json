@@ -196,12 +196,12 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "SchurMixedUnitaryRank/Sanity.lean",
   "source_files": 7,
-  "sources_sha256": "17063fdeaaba121a76f7e99c29698922c05b25a9770051fec5720c236feb2d59",
+  "sources_sha256": "b24b82670f3ad82abea430152ebf1aa7bbd954596964336c15c5051eedeccc54",
   "per_file_sha256": {
     "SchurMixedUnitaryRank.lean": "3b80d34b17b11f537bfc7cd60f6210f83b7af676be4c41202e0642283b36ed73",
     "SchurMixedUnitaryRank/Defs.lean": "09045171f39bcabc2c0d7fa2e1d3f124bb59ee9e91456c58366a98df44da4dd6",
     "SchurMixedUnitaryRank/Main.lean": "c2ae37008c5de96ccbd8ced492bf1dd0f4cb140e63929d9cdbac2daa6c4b2613",
-    "SchurMixedUnitaryRank/MubFourier.lean": "f250776ad3d160537a186abe0f5d62e75ef92512c8586c7ff11b8d9cf21ff5ad",
+    "SchurMixedUnitaryRank/MubFourier.lean": "6a587850439fcfe09bc16752ebafcc742ae1b05b19dd3815115be15119f5e97d",
     "SchurMixedUnitaryRank/Sanity.lean": "708193ed730d2fdc8c8d5eb4b41d345d507604ef489a29d1eaa199547c6c9ebd",
     "SchurMixedUnitaryRank/SchurToroidal.lean": "bca63f8e62c2647b01c67edc0651ab2fca4d49f13eaf080291c8c33ae2e6269a",
     "SchurMixedUnitaryRank/Verify.lean": "b54ffe616cafac0d73f67699b8d29e9af8140c7de65be9f72034f9704bef98d1"
@@ -211,7 +211,7 @@
     "SchurMixedUnitaryRank.lean": "3b80d34b17b11f537bfc7cd60f6210f83b7af676be4c41202e0642283b36ed73",
     "SchurMixedUnitaryRank/Defs.lean": "09045171f39bcabc2c0d7fa2e1d3f124bb59ee9e91456c58366a98df44da4dd6",
     "SchurMixedUnitaryRank/Main.lean": "c2ae37008c5de96ccbd8ced492bf1dd0f4cb140e63929d9cdbac2daa6c4b2613",
-    "SchurMixedUnitaryRank/MubFourier.lean": "f250776ad3d160537a186abe0f5d62e75ef92512c8586c7ff11b8d9cf21ff5ad",
+    "SchurMixedUnitaryRank/MubFourier.lean": "6a587850439fcfe09bc16752ebafcc742ae1b05b19dd3815115be15119f5e97d",
     "SchurMixedUnitaryRank/SchurToroidal.lean": "bca63f8e62c2647b01c67edc0651ab2fca4d49f13eaf080291c8c33ae2e6269a",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "df6516ab46bcfeaa524106f0fe0911fbdd1c11e26a25655cb16717201e51d7f0"

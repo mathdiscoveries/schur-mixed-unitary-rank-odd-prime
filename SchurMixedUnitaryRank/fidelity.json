@@ -2,10 +2,10 @@
   "schema_version": 2,
   "target": "SchurMixedUnitaryRank",
   "spec_module": "Challenge",
-  "sources_sha256": "17063fdeaaba121a76f7e99c29698922c05b25a9770051fec5720c236feb2d59",
+  "sources_sha256": "b24b82670f3ad82abea430152ebf1aa7bbd954596964336c15c5051eedeccc54",
   "verdict": "PASS",
   "blocking_reds": 0,
-  "discipline": "pure-math",
+  "discipline": "physics",
   "scope": {
     "axiom_reports": 82,
     "specification_definitions": 14,
@@ -100,7 +100,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.IsCorrelationMatrix",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "Girard et al., arXiv:2003.14405 (correlation matrices: PSD with unit diagonal); the informal claim ledger C01",
       "restrictions": [],
       "stated_in": [],
@@ -110,7 +110,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.HasMixedUnitaryDecomp",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "Girard et al., arXiv:2003.14405 (mixed-unitary channels); Watrous, The Theory of Quantum Information, Sec. 4.1",
       "restrictions": [],
       "stated_in": [],
@@ -120,7 +120,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.HasToroidalDecomp",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "Girard et al., arXiv:2003.14405, Proposition 12 (convex combinations of unimodular rank-one matrices); the informal claim ledger C01",
       "restrictions": [],
       "stated_in": [],
@@ -130,7 +130,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.IsMixedUnitaryRank",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "Girard et al., arXiv:2003.14405 (mixed-unitary rank = least number of unitaries); the informal claim ledger C04-C06",
       "restrictions": [],
       "stated_in": [],
@@ -150,7 +150,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.mubVec",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "Ivanovic (1981); Wootters and Fields (1989), quadratic-phase mutually unbiased bases for odd prime p",
       "restrictions": [],
       "stated_in": [],
@@ -160,7 +160,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.qFrame",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "Standard basis concatenated with the unitary DFT basis, Q = [I_p | F], F_{z,k} = zeta^{kz}/sqrt p",
       "restrictions": [],
       "stated_in": [],
@@ -170,7 +170,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.mubAtomVec",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "The informal claim ledger C02 (u_{t,j}(m) = <q_m, v_{t,j}>)",
       "restrictions": [],
       "stated_in": [],
@@ -180,7 +180,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.mubAtomMat",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "The informal claim ledger C03 (E_{t,j} = u_{t,j} u_{t,j}*)",
       "restrictions": [],
       "stated_in": [],
@@ -190,7 +190,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.mubChannelMatrix",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "The informal claim ledger C04-C06 (B_w = sum_{t=1}^{p-1} sum_j w_{t,j} E_{t,j})",
       "restrictions": [],
       "stated_in": [],
@@ -210,7 +210,7 @@
     },
     {
       "decl": "SchurMixedUnitaryRank.zv01WitnessWeights",
-      "discipline": "pure-math",
+      "discipline": "physics",
       "canonical_reference": "The informal claim ledger C05 ((1,2,2,1,2,2)/10)",
       "restrictions": [],
       "stated_in": [],
@@ -354,5 +354,6 @@
       "line": 177,
       "justification": "The hypotheses p.Prime and p != 2 force p >= 3, so Fin (p - 1) in the existential, and 2 * p - 1 and (p - 1)^2 + 1 in the conclusion, are all exact."
     }
-  ]
+  ],
+  "shipped_source_files": 7
 }
