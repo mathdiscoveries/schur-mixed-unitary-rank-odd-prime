@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+title: "SchurMixedUnitaryRank: Quadratic Mixed-Unitary Rank p^2 - 2p + 2 for Odd-Prime Schur Channels"
+type: software
+authors:
+  - family-names: Hughes
+    given-names: Tyler B.
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+url: "https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime"
+abstract: >-
+  Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization establishing
+  quadratic mixed-unitary rank p^2 - 2p + 2 for Choi-rank-p Schur channels on
+  M_{2p}(C) constructed with strictly positive rational weights for every odd
+  prime p, together with the closed-form expression 6 - max(mu_1, mu_2)
+  for every strictly positive real probability array at p = 3 and an explicit rational-weight Choi-rank-3 witness
+  attaining mixed-unitary rank 5 at p = 3. Proves 6 tracked compared statements
+  (2 core theorems: 1 unconditional, 1 conditional on CyclicPRootFinite p; plus
+  4 unconditional supporting statements, i.e., 5 of 6 tracked statements
+  unconditional) in Solution.lean and the SchurMixedUnitaryRank library with
+  zero sorry in Solution.lean and the library, zero native_decide, and standard
+  axioms {propext, Classical.choice, Quot.sound} only. The 5 unconditional
+  tracked statements cover Girard et al. Prop. 12, Gauss-sum unimodularity,
+  exact real span dimension (p - 1)^2 + 1 via discrete Fourier inversion, the
+  p = 3 simplex formula, and the explicit rational-weight rank-5 witness; the
+  general odd-prime core theorem is parameterized solely by the atomic external
+  citation hypothesis CyclicPRootFinite p (Haagerup, arXiv:0803.2629, Theorem
+  3.5). Generated and checked by AI systems. No human mathematician has yet
+  refereed the proof.

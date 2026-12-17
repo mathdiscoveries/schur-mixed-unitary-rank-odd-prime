@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SchurMixedUnitaryRank.schur_mixed_unitary_iff_toroidal",
+    "SchurMixedUnitaryRank.mub_atoms_unimodular",
+    "SchurMixedUnitaryRank.mub_span_finrank_eq",
+    "SchurMixedUnitaryRank.zv01_p3_simplex_mixed_unitary_rank",
+    "SchurMixedUnitaryRank.zv01_p3_explicit_rank_five",
+    "SchurMixedUnitaryRank.zv02_odd_prime_mixed_unitary_rank"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

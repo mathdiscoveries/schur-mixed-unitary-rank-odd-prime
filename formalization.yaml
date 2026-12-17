@@ -1,0 +1,269 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Quadratic Mixed-Unitary Rank p^2 - 2p + 2 for Odd-Prime Schur Channels"
+  description: >-
+    This Lean 4 + Mathlib formalization proves 6 tracked compared statements
+    (2 core theorems — 1 unconditional, 1 parameterized solely by the atomic
+    external citation hypothesis CyclicPRootFinite p, Haagerup arXiv:0803.2629
+    Theorem 3.5 — plus 4 unconditional supporting results, i.e., 5 of 6
+    tracked statements unconditional): equivalence of mixed-unitary and
+    toroidal rank for Schur channels (Girard et al. Proposition 12); Gauss-sum
+    unimodularity of the p(p - 1) MUB correlation atoms on C^{2p} for every
+    odd prime p; exact real span dimension (p - 1)^2 + 1 via discrete Fourier
+    inversion (recovering the orthogonal MUB simplex dimension of Bengtsson
+    and Ericsson, arXiv:quant-ph/0410120); the closed-form expression
+    6 - max(mu_1, mu_2) at p = 3 for every strictly positive real probability
+    array via Vieta cyclic 3-root
+    classification; a rational-weight Choi-rank-3 witness on M_6 attaining
+    mixed-unitary rank 5; and for every odd prime p satisfying
+    CyclicPRootFinite p, a Schur channel on M_{2p} constructed with strictly
+    positive rational weights having Choi rank p, operator-system dimension
+    2p - 1, and exact mixed-unitary rank (p - 1)^2 + 1 = p^2 - 2p + 2.
+    https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["quant-ph", "math.OA", "math.CO"]
+  msc2020: ["81P45", "46L07", "15B48", "05B20"]
+
+sources:
+  - title: "Quadratic Mixed-Unitary Rank p^2 - 2p + 2 for Odd-Prime Schur Channels"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime"
+    type: paper
+    location: "https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion catalog record (https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On the mixed-unitary rank of quantum channels"
+    authors:
+      - "Mark Girard"
+      - "Debbie Leung"
+      - "Jeremy Levick"
+      - "Chi-Kwong Li"
+      - "Vern Paulsen"
+      - "Yiu Tung Poon"
+      - "John Watrous"
+    id: "arXiv:2003.14405"
+    type: paper
+    location: "https://arxiv.org/abs/2003.14405"
+    relationship: background
+    author_endorsement: n/a
+    note: "Commun. Math. Phys. 394 (2022), 919-951, doi:10.1007/s00220-022-04412-y. Establishes N <= r^2 - s + 1 (Theorem 3), N <= r^2 - r + 1 (Corollary 4), Schur-channel mixed-unitary/toroidal equivalence (Proposition 12, formalized in Theorem 1), and linear lower bounds N = 2r - 2 (Examples 10, 16, 17). Full PDF checked."
+  - title: "Cyclic p-roots of prime lengths p and related complex Hadamard matrices"
+    authors:
+      - "Uffe Haagerup"
+    id: "arXiv:0803.2629"
+    type: paper
+    location: "https://arxiv.org/abs/0803.2629"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theorem 3.5 proves finiteness of cyclic p-roots (at most C(2p - 2, p - 1)) for every prime p via Chebotarev's theorem. Serves as the sole atomic external citation hypothesis CyclicPRootFinite p for Theorem 6 (proved unconditionally inside Lean at p = 3 via cyclicPRootFinite_three). Full PDF checked."
+  - title: "Nonsaturation of the mixed-unitary rank bound"
+    authors:
+      - "Zixuan He"
+    id: "doi:10.5281/zenodo.25145439"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25145439"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Zenodo preprint (2026-12-13). Proves upper bound N <= r^2 - r for all Choi ranks r >= 2 without constructing lower-bound channels; paired with Theorem 6, pins the maximum rank-only bound to [p^2 - 2p + 2, p^2 - p] for every odd prime p. Full PDF checked."
+  - title: "The complex cut body on four labels"
+    authors:
+      - "Jon McBee"
+    id: "doi:10.5281/zenodo.25158062"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25158062"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Zenodo preprint (2026-12-13). Proves every 4 x 4 toroidal correlation matrix has toroidal rank <= 4 (Theorem 3), confirming n = 4 cannot attain N = 5 at Choi rank 3. Full PDF checked."
+  - title: "Cuts and semidefinite liftings for the complex cut polytope"
+    authors:
+      - "Lennart Sinjorgo"
+      - "Renata Sotirov"
+      - "Miguel F. Anjos"
+    id: "arXiv:2402.04731"
+    type: paper
+    location: "https://arxiv.org/abs/2402.04731"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2402.04731v3 (2024). Studies valid inequalities and second-order Lasserre semidefinite liftings for the complex cut polytope without toroidal-rank or mixed-unitary-rank bounds as a function of matrix rank (full 34-page arXiv PDF checked, Sections 1-7)."
+  - title: "Bound the mixed-unitary rank using the span of the Kraus products (facebookresearch/atlas-lean#45897)"
+    authors:
+      - "facebookresearch/atlas-lean contributors"
+    id: "https://github.com/facebookresearch/atlas-lean/pull/45897"
+    type: other
+    location: "https://github.com/facebookresearch/atlas-lean/pull/45897"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Open GitHub PR (2026-12-12) formalizing only the Girard et al. Theorem 3 upper bound N <= r^2 - s + 1 in Lean 4 without lower-bound constructions."
+  - title: "Collective phase factorization and sharp records for graph Schur channels (the-omega-institute/trureturing-requests#1779)"
+    authors:
+      - "the-omega-institute/trureturing-requests contributors"
+    id: "https://github.com/the-omega-institute/trureturing-requests/issues/1779"
+    type: other
+    location: "https://github.com/the-omega-institute/trureturing-requests/issues/1779"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Open GitHub issue (2026-12-07; unrefereed) constructing a 5-level graph Schur channel with Choi rank 3 and mixed-unitary rank 4 whose k-fold tensor powers give Choi rank r = 3^k and superlinear mixed-unitary rank N = 4^k = r^(log_3 4), below our quadratic family p^2 - 2p + 2."
+  - title: "ZS-M77: Gap-Constrained Mass Cycles, Unitary Flattening, and Mixed-Unitary Rank"
+    authors:
+      - "Kang Kyunglim"
+    id: "ZS-M77"
+    type: other
+    location: "https://github.com/search?q=ZS-M77+mixed-unitary+rank"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Preprint record (2026-12-05) constructing a non-Schur qutrit channel of Choi rank r = 5 with mixed-unitary rank N = 9 (2r - 1); by contrast, this package's C06 (manuscript Theorem 1) gives N = 17 at r = 5 and the quadratic family p^2 - 2p + 2 for all odd primes p."
+  - title: "Geometrical description of quantal state determination"
+    authors:
+      - "I. D. Ivonovic" # Crossref/IOP 1981 metadata spelling for I. D. Ivanovic
+    id: "doi:10.1088/0305-4470/14/12/019"
+    type: paper
+    location: "https://doi.org/10.1088/0305-4470/14/12/019"
+    relationship: background
+    author_endorsement: n/a
+    note: "I. D. Ivanovic (indexed in Crossref as I. D. Ivonovic), J. Phys. A: Math. Gen. 14 (1981), 3241-3245. Original prime-dimension quadratic-phase MUB construction (cited via Girard et al.; Crossref metadata verified, original 1981 journal text unread)."
+  - title: "Optimal state-determination by mutually unbiased measurements"
+    authors:
+      - "William K. Wootters"
+      - "Brian D. Fields"
+    id: "doi:10.1016/0003-4916(89)90322-9"
+    type: paper
+    location: "https://doi.org/10.1016/0003-4916(89)90322-9"
+    relationship: background
+    author_endorsement: n/a
+    note: "Annals of Physics 191 (1989), 363-381. Extension of complete sets of d + 1 mutually unbiased bases to all prime-power dimensions d (cited via Girard et al.; Crossref metadata verified, original 1989 journal text unread)."
+  - title: "Functions of modulus 1 on Z_n whose Fourier transforms have constant modulus, and 'cyclic n-roots'"
+    authors:
+      - "Goran Bjorck"
+    id: "doi:10.1007/978-94-009-0665-5_10"
+    type: paper
+    location: "https://doi.org/10.1007/978-94-009-0665-5_10"
+    relationship: background
+    author_endorsement: n/a
+    note: "NATO ASI Ser. C 315 (1990), 131-140. Introduced cyclic n-roots and the consecutive-ratio bijection with bi-unimodular sequences (cited via Haagerup arXiv:0803.2629 Section 1; Crossref metadata verified, original chapter unread)."
+  - title: "A faster way to count the solutions of inhomogeneous systems of algebraic equations, with applications to cyclic n-roots"
+    authors:
+      - "Goran Bjorck"
+      - "Ralf Froberg"
+    id: "doi:10.1016/S0747-7171(08)80153-8"
+    type: paper
+    location: "https://doi.org/10.1016/S0747-7171(08)80153-8"
+    relationship: background
+    author_endorsement: n/a
+    note: "J. Symbolic Comput. 12 (1991), 329-336. Computer-algebra enumeration of small-length cyclic n-roots including gamma(5) = 70, gamma_u(5) = 20 (cited via Haagerup arXiv:0803.2629 Section 1; Crossref metadata verified, original text unread)."
+  - title: "Square multiples n give infinitely many cyclic n-roots"
+    authors:
+      - "Jorgen Backelin"
+    id: "backelin-1989-stockholm-report-8"
+    type: other
+    location: "Reports, Matematiska Institutionen, Stockholms Universitet, No. 8 (1989)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Shows that square-divisible lengths n admit infinitely many cyclic n-roots. Documents the Backelin attribution in Sanity.lean:239-240 for the elementary n = 4 family (t, t^-1, -t, -t^-1), which is proved directly inside Lean 4 (original 1989 Stockholm research report unread; bibliographic record verified via secondary cyclic n-root literature)."
+  - title: "On biunimodular vectors for unitary matrices"
+    authors:
+      - "Hartmut Fuhr"
+      - "Ziemowit Rzeszotnik"
+    id: "arXiv:1506.06738"
+    type: paper
+    location: "https://arxiv.org/abs/1506.06738"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1506.06738v1 (2015). Extends the harmonic-analysis study of biunimodular vectors from Fourier matrices to arbitrary unitary matrices (arXiv metadata and abstract verified directly)."
+  - title: "Mutually Unbiased Bases and The Complementarity Polytope"
+    authors:
+      - "Ingemar Bengtsson"
+      - "Asa Ericsson"
+    id: "arXiv:quant-ph/0410120"
+    type: paper
+    location: "https://arxiv.org/abs/quant-ph/0410120"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:quant-ph/0410120v1 (2004). Establishes that mutually unbiased bases correspond to mutually orthogonal centered (p - 1)-simplices in the space of unit-trace Hermitian matrices, providing the geometric antecedent for supporting result C03 (mub_span_finrank_eq); arXiv metadata and abstract verified directly."
+  - title: "Using topology to reveal all mutually unbiased bases in dimension six"
+    authors:
+      - "Mateo Cardenes Wuttig"
+      - "Joseph Tindall"
+    id: "arXiv:2611.06917"
+    type: paper
+    location: "https://arxiv.org/abs/2611.06917"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2611.06917v1 (2026). Theorem 3 reports a computer-assisted classification of all sets of mutually unbiased bases in dimension six, none with four or more bases; cited in the companion preprint for the d = 6 entry of the Example 17 comparison table. Pages 1-2 and 6-7 read directly; interval-arithmetic certificates not replayed. No Lean declaration depends on it."
+
+related_formalizations:
+  - id: "https://github.com/facebookresearch/atlas-lean/pull/45897"
+    relationship: independent
+    note: "An independent open Lean 4 PR formalizing the Girard et al. Theorem 3 upper bound N <= r^2 - s + 1. This package neither imports nor references that code (lake-manifest.json lists only leanprover and leanprover-community dependencies) and instead proves mixed-unitary/toroidal equivalence and the quadratic lower-bound family p^2 - 2p + 2 for odd-prime Schur channels."
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the SchurMixedUnitaryRank library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Proves all 6 of 6 compared claims (5 unconditionally in pure-kernel Lean 4; Theorem 6 zv02_odd_prime_mixed_unitary_rank parameterized solely by the atomic external citation hypothesis CyclicPRootFinite p, Haagerup arXiv:0803.2629 Theorem 3.5, which is proved unconditionally inside Lean at p = 3 via cyclicPRootFinite_three). Verify.lean runs 82 explicit axiom queries covering all 14 specification definitions, all 6 compared theorems, and all 62 public supporting lemmas."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the package without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks on Solution.lean and the library) performed mechanical proof checking. Theorem 6 takes the single atomic published citation hypothesis CyclicPRootFinite p (U. Haagerup, arXiv:0803.2629, Theorem 3.5); Theorems 1-5 are unconditional in pure-kernel Lean 4. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Five of six compared theorems (C01-C05) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses. Theorem C06 (zv02_odd_prime_mixed_unitary_rank) takes the single atomic external citation hypothesis CyclicPRootFinite p (U. Haagerup, arXiv:0803.2629, Theorem 3.5: finiteness of cyclic p-roots for every prime p), which is itself proved unconditionally inside Lean at p = 3 via cyclicPRootFinite_three."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via SchurMixedUnitaryRank/Verify.lean and SchurMixedUnitaryRank/Sanity.lean (82 explicit axiom queries in Verify.lean covering all 14 specification definitions, all 6 compared theorems, and all 62 public supporting lemmas; 33 public Sanity theorems covering affirmative and negative tests for all 14 specification definitions in Challenge.lean and explicit hypothesis-satisfiability witnesses for all 5 binder-bearing compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in SchurMixedUnitaryRank/fidelity.json maps all 6 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references, domain-model checks for all 14 definitions, and all 12 footgun signoffs. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "SchurMixedUnitaryRank"
+  statements:
+    - source: "C01 (Challenge.lean)"
+      lean: "SchurMixedUnitaryRank.schur_mixed_unitary_iff_toroidal"
+      module: "Challenge"
+      status: proved
+      note: "Unconditional equivalence between length-N mixed-unitary decompositions of a Schur channel X |-> hadamard B X and length-N toroidal decompositions of its correlation matrix B (Girard et al., arXiv:2003.14405, Proposition 12)."
+    - source: "C02 (Challenge.lean)"
+      lean: "SchurMixedUnitaryRank.mub_atoms_unimodular"
+      module: "Challenge"
+      status: proved
+      note: "Unconditional Gauss-sum unimodularity: every entry of mubAtomVec p t j has modulus 1 for every odd prime p and 1 <= t < p."
+    - source: "C03 (Challenge.lean)"
+      lean: "SchurMixedUnitaryRank.mub_span_finrank_eq"
+      module: "Challenge"
+      status: proved
+      note: "Unconditional discrete Fourier inversion proof that the real span of the p(p - 1) MUB correlation atoms has exact real dimension (p - 1)^2 + 1 for every odd prime p."
+    - source: "C04 (Challenge.lean)"
+      lean: "SchurMixedUnitaryRank.zv01_p3_simplex_mixed_unitary_rank"
+      module: "Challenge"
+      status: proved
+      note: "Unconditional p = 3 simplex classification: for every strictly positive probability weight w on Fin 2 x Fin 3, mubChannelMatrix 3 w is a 6 x 6 correlation matrix of Choi rank 3, operator-system dimension 5, and exact mixed-unitary rank 6 - max(minMultiplicity (w 0), minMultiplicity (w 1))."
+    - source: "C05 (Challenge.lean)"
+      lean: "SchurMixedUnitaryRank.zv01_p3_explicit_rank_five"
+      module: "Challenge"
+      status: proved
+      note: "Unconditional rational-weight witness (1, 2, 2, 1, 2, 2) / 10 yielding a 6 x 6 correlation matrix of Choi rank 3, operator-system dimension 5, and exact mixed-unitary rank 5."
+    - source: "C06 (Challenge.lean)"
+      lean: "SchurMixedUnitaryRank.zv02_odd_prime_mixed_unitary_rank"
+      module: "Challenge"
+      status: proved
+      note: "All odd primes p satisfying the atomic external citation hypothesis CyclicPRootFinite p (Haagerup, arXiv:0803.2629, Theorem 3.5): existence of a strictly positive rational weight vector w yielding a 2p x 2p Schur channel correlation matrix of Choi rank p, operator-system dimension 2p - 1, and exact mixed-unitary rank (p - 1)^2 + 1 = p^2 - 2p + 2."

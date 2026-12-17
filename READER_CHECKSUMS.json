@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "README.md",
+      "source_sha256": "bd2aef649d1034ff0861fdcf033cf02b52d0ed22360993f8cfb8ad89aed80686",
+      "source_lines": 46,
+      "reader_sha256": "ee31fff043c57f368255b608a34bef215cffc86337b1ef143f5273c5a23f03f7",
+      "reader_lines": 48,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SchurMixedUnitaryRank/fidelity.json",
+      "source_sha256": "b3a1e40dd63df8397d2b8b0c26f03194c28a246f0af865516249bc5405ff0a7d",
+      "source_lines": 423,
+      "reader_sha256": "92a7e315c623fa3f2feef6dc5d3953041d2d1c14b0a6552a438333449f9be3d6",
+      "reader_lines": 358,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SchurMixedUnitaryRank/receipt.json",
+      "source_sha256": "3ce810f6bcdda774b95b68612ca286d2cfb89d73980c4a5ba0473d8e7c0700fb",
+      "source_lines": 1590,
+      "reader_sha256": "8ee416fb4caa2e1ed349f32ebf878e59f0416609d4dcb04d869f5f5e830e4f2c",
+      "reader_lines": 1446,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "9b6d2713e94adc5107a5a2e9917c904ba1edface55f9fd2f7769139cc67fe3a3",
+      "source_lines": 269,
+      "reader_sha256": "69f1cf035215f2f6b9a01a2fa03d5531244f978ab58fd78b3c34bbde4169a167",
+      "reader_lines": 269,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

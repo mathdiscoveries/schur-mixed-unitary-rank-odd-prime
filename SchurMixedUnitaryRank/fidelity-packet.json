@@ -1,0 +1,253 @@
+{
+  "definitions": [
+    {
+      "equations": [
+        {
+          "name": "SchurMixedUnitaryRank.CyclicPRootFinite.eq_1",
+          "statement": "∀ (p : ℕ), SchurMixedUnitaryRank.CyclicPRootFinite p = {z : Fin p → ℂ | (∀ (m : ℕ), 1 ≤ m → m ≤ p - 1 → ∑ k : Fin p, ∏ r ∈ Finset.range m, z ⟨((↑k : ℕ) + r) % p, ⋯⟩ = 0) ∧ ∏ k : Fin p, z k = 1}.Finite"
+        }
+      ],
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.CyclicPRootFinite",
+      "type": "ℕ → Prop",
+      "value": "fun (p : ℕ) =>\n  {z : Fin p → ℂ |\n      (∀ (m : ℕ), 1 ≤ m → m ≤ p - 1 → ∑ k : Fin p, ∏ r ∈ Finset.range m, z ⟨(↑k + r) % p, ⋯⟩ = 0) ∧\n        ∏ k : Fin p, z k = 1}.Finite",
+      "value_typed": "fun (p : ℕ) =>\n  {z : Fin p → ℂ |\n      (∀ (m : ℕ), 1 ≤ m → m ≤ p - 1 → ∑ k : Fin p, ∏ r ∈ Finset.range m, z ⟨((↑k : ℕ) + r) % p, ⋯⟩ = 0) ∧\n        ∏ k : Fin p, z k = 1}.Finite"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.HasMixedUnitaryDecomp",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℂ → ℕ → Prop",
+      "value": "fun {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) =>\n  ∃ (w : Fin N → ℝ) (U : Fin N → Matrix (Fin n) (Fin n) ℂ),\n    (∀ (a : Fin N), 0 < w a) ∧\n      ∑ a : Fin N, w a = 1 ∧\n        (∀ (a : Fin N), U a * (U a).conjTranspose = 1 ∧ (U a).conjTranspose * U a = 1) ∧\n          ∀ (X : Matrix (Fin n) (Fin n) ℂ),\n            SchurMixedUnitaryRank.hadamard B X = ∑ a : Fin N, ↑(w a) • (U a * X * (U a).conjTranspose)",
+      "value_typed": "fun {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) =>\n  ∃ (w : Fin N → ℝ) (U : Fin N → Matrix (Fin n) (Fin n) ℂ),\n    (∀ (a : Fin N), 0 < w a) ∧\n      ∑ a : Fin N, w a = 1 ∧\n        (∀ (a : Fin N), U a * (U a).conjTranspose = 1 ∧ (U a).conjTranspose * U a = 1) ∧\n          ∀ (X : Matrix (Fin n) (Fin n) ℂ),\n            SchurMixedUnitaryRank.hadamard B X = ∑ a : Fin N, (↑(w a) : ℂ) • (U a * X * (U a).conjTranspose)"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.HasToroidalDecomp",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℂ → ℕ → Prop",
+      "value": "fun {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) =>\n  ∃ (w : Fin N → ℝ) (x : Fin N → Fin n → ℂ),\n    (∀ (a : Fin N), 0 < w a) ∧\n      ∑ a : Fin N, w a = 1 ∧\n        (∀ (a : Fin N) (i : Fin n), ‖x a i‖ = 1) ∧ B = ∑ a : Fin N, ↑(w a) • Matrix.vecMulVec (x a) (star (x a))",
+      "value_typed": "fun {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) =>\n  ∃ (w : Fin N → ℝ) (x : Fin N → Fin n → ℂ),\n    (∀ (a : Fin N), 0 < w a) ∧\n      ∑ a : Fin N, w a = 1 ∧\n        (∀ (a : Fin N) (i : Fin n), ‖x a i‖ = 1) ∧ B = ∑ a : Fin N, (↑(w a) : ℂ) • Matrix.vecMulVec (x a) (star (x a))"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.IsCorrelationMatrix",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℂ → Prop",
+      "value": "fun {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) =>\n  B.conjTranspose = B ∧\n    (∀ (v : Fin n → ℂ), 0 ≤ (∑ i : Fin n, ∑ j : Fin n, star (v i) * B i j * v j).re) ∧ ∀ (i : Fin n), B i i = 1"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.IsMixedUnitaryRank",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℂ → ℕ → Prop",
+      "value": "fun {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) =>\n  SchurMixedUnitaryRank.HasMixedUnitaryDecomp B N ∧ ∀ (M : ℕ), SchurMixedUnitaryRank.HasMixedUnitaryDecomp B M → N ≤ M"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.hadamard",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℂ → Matrix (Fin n) (Fin n) ℂ → Matrix (Fin n) (Fin n) ℂ",
+      "value": "fun {n : ℕ} (A B : Matrix (Fin n) (Fin n) ℂ) => Matrix.of fun (i j : Fin n) => A i j * B i j",
+      "value_typed": "fun {n : ℕ} (A B : Matrix (Fin n) (Fin n) ℂ) =>\n  (Matrix.of : (Fin n → Fin n → ℂ) → Matrix (Fin n) (Fin n) ℂ) fun (i j : Fin n) => A i j * B i j"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.minMultiplicity",
+      "type": "{n : ℕ} → (Fin n → ℝ) → ℕ",
+      "value": "fun {n : ℕ} (v : Fin n → ℝ) => {j : Fin n | ∀ (j' : Fin n), v j ≤ v j'}.card"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.mubAtomMat",
+      "type": "(p : ℕ) → ℕ → ℕ → Matrix (Fin (2 * p)) (Fin (2 * p)) ℂ",
+      "value": "fun (p t j : ℕ) =>\n  Matrix.vecMulVec (SchurMixedUnitaryRank.mubAtomVec p t j) (star (SchurMixedUnitaryRank.mubAtomVec p t j))"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.mubAtomVec",
+      "type": "(p : ℕ) → ℕ → ℕ → Fin (2 * p) → ℂ",
+      "value": "fun (p t j : ℕ) (m : Fin (2 * p)) =>\n  ∑ z : Fin p, star (SchurMixedUnitaryRank.qFrame p z m) * SchurMixedUnitaryRank.mubVec p t j z"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.mubChannelMatrix",
+      "type": "(p : ℕ) → (Fin (p - 1) → Fin p → ℝ) → Matrix (Fin (2 * p)) (Fin (2 * p)) ℂ",
+      "value": "fun (p : ℕ) (w : Fin (p - 1) → Fin p → ℝ) =>\n  ∑ t : Fin (p - 1), ∑ j : Fin p, ↑(w t j) • SchurMixedUnitaryRank.mubAtomMat p (↑t + 1) ↑j",
+      "value_typed": "fun (p : ℕ) (w : Fin (p - 1) → Fin p → ℝ) =>\n  ∑ t : Fin (p - 1), ∑ j : Fin p, (↑(w t j) : ℂ) • SchurMixedUnitaryRank.mubAtomMat p ((↑t : ℕ) + 1) (↑j : ℕ)"
+    },
+    {
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.mubVec",
+      "type": "(p : ℕ) → ℕ → ℕ → Fin p → ℂ",
+      "value": "fun (p t j : ℕ) (z : Fin p) => SchurMixedUnitaryRank.zeta p ^ (t * ↑z ^ 2 + j * ↑z)",
+      "value_typed": "fun (p t j : ℕ) (z : Fin p) => SchurMixedUnitaryRank.zeta p ^ (t * (↑z : ℕ) ^ 2 + j * (↑z : ℕ))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.qFrame",
+      "type": "(p : ℕ) → Matrix (Fin p) (Fin (2 * p)) ℂ",
+      "value": "fun (p : ℕ) =>\n  Matrix.of fun (z : Fin p) (m : Fin (2 * p)) =>\n    if ↑m < p then if ↑z = ↑m then 1 else 0 else (↑√↑p)⁻¹ * SchurMixedUnitaryRank.zeta p ^ ((↑m - p) * ↑z)",
+      "value_typed": "fun (p : ℕ) =>\n  (Matrix.of : (Fin p → Fin (2 * p) → ℂ) → Matrix (Fin p) (Fin (2 * p)) ℂ) fun (z : Fin p) (m : Fin (2 * p)) =>\n    if (↑m : ℕ) < p then if (↑z : ℕ) = (↑m : ℕ) then 1 else 0\n    else (↑√(↑p : ℝ) : ℂ)⁻¹ * SchurMixedUnitaryRank.zeta p ^ (((↑m : ℕ) - p) * (↑z : ℕ))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℂ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℂ"
+          ],
+          "name": "SchurMixedUnitaryRank.zeta.eq_1",
+          "statement": "∀ (p : ℕ), SchurMixedUnitaryRank.zeta p = Complex.exp (2 * (↑Real.pi : ℂ) * Complex.I / (↑p : ℂ))"
+        }
+      ],
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.zeta",
+      "type": "ℕ → ℂ",
+      "value": "fun (p : ℕ) => Complex.exp (2 * ↑Real.pi * Complex.I / ↑p)",
+      "value_typed": "fun (p : ℕ) => Complex.exp (2 * (↑Real.pi : ℂ) * Complex.I / (↑p : ℂ))"
+    },
+    {
+      "equations": [
+        {
+          "name": "SchurMixedUnitaryRank.zv01WitnessWeights.eq_1",
+          "statement": "∀ (x : Fin 2) (j : Fin 3), SchurMixedUnitaryRank.zv01WitnessWeights x j = if j = 0 then 1 / 10 else 2 / 10"
+        }
+      ],
+      "kind": "def",
+      "name": "SchurMixedUnitaryRank.zv01WitnessWeights",
+      "type": "Fin 2 → Fin 3 → ℝ",
+      "value": "fun (x : Fin 2) (j : Fin 3) => if j = 0 then 1 / 10 else 2 / 10"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SchurMixedUnitaryRank.CyclicPRootFinite",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.CyclicPRootFinite",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.hadamard",
+      "details": [
+        "Matrix.hadamard"
+      ],
+      "kind": "shadows_library_name"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.mubChannelMatrix",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.mub_span_finrank_eq",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.qFrame",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.qFrame",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.qFrame",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.zeta",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.zv01WitnessWeights",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.zv01_p3_simplex_mixed_unitary_rank",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SchurMixedUnitaryRank.zv02_odd_prime_mixed_unitary_rank",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "SchurMixedUnitaryRank.mub_atoms_unimodular",
+      "statement": "∀ (p : ℕ), Nat.Prime p → p ≠ 2 → ∀ (t j : ℕ), 1 ≤ t → t < p → ∀ (m : Fin (2 * p)), ‖SchurMixedUnitaryRank.mubAtomVec p t j m‖ = 1",
+      "statement_sha256": "a75b820288f42984fe06e5508bfacab65766517c86f5d1612444107790f92d62"
+    },
+    {
+      "name": "SchurMixedUnitaryRank.mub_span_finrank_eq",
+      "statement": "∀ (p : ℕ), Nat.Prime p → p ≠ 2 → Module.finrank ℝ ↥(Submodule.span ℝ (Set.range fun (tj : Fin (p - 1) × Fin p) => SchurMixedUnitaryRank.mubAtomMat p (↑tj.1 + 1) ↑tj.2)) = (p - 1) ^ 2 + 1",
+      "statement_sha256": "5c12f5495db85abdf63724760e1832caf8ff0ece3b686e60f7f7a47a4f479f90",
+      "statement_typed": "∀ (p : ℕ), Nat.Prime p → p ≠ 2 → Module.finrank ℝ ↥(Submodule.span ℝ (Set.range fun (tj : Fin (p - 1) × Fin p) => SchurMixedUnitaryRank.mubAtomMat p ((↑tj.1 : ℕ) + 1) (↑tj.2 : ℕ))) = (p - 1) ^ 2 + 1"
+    },
+    {
+      "name": "SchurMixedUnitaryRank.schur_mixed_unitary_iff_toroidal",
+      "statement": "∀ {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ), SchurMixedUnitaryRank.IsCorrelationMatrix B → ∀ (N : ℕ), SchurMixedUnitaryRank.HasMixedUnitaryDecomp B N ↔ SchurMixedUnitaryRank.HasToroidalDecomp B N",
+      "statement_sha256": "bd61e7ea9370ab09d632016fa7a0f43366d2a5d5d35e4191563a499ff2c1434f"
+    },
+    {
+      "name": "SchurMixedUnitaryRank.zv01_p3_explicit_rank_five",
+      "statement": "SchurMixedUnitaryRank.IsCorrelationMatrix (SchurMixedUnitaryRank.mubChannelMatrix 3 SchurMixedUnitaryRank.zv01WitnessWeights) ∧ (SchurMixedUnitaryRank.mubChannelMatrix 3 SchurMixedUnitaryRank.zv01WitnessWeights).rank = 3 ∧ (SchurMixedUnitaryRank.hadamard (SchurMixedUnitaryRank.mubChannelMatrix 3 SchurMixedUnitaryRank.zv01WitnessWeights) ((SchurMixedUnitaryRank.mubChannelMatrix 3 SchurMixedUnitaryRank.zv01WitnessWeights).map star)).rank = 5 ∧ SchurMixedUnitaryRank.IsMixedUnitaryRank (SchurMixedUnitaryRank.mubChannelMatrix 3 SchurMixedUnitaryRank.zv01WitnessWeights) 5",
+      "statement_sha256": "8eadd236a69f3a93731c69cae02f1681634db16a6a30c754901a45a56ab0f8a0"
+    },
+    {
+      "name": "SchurMixedUnitaryRank.zv01_p3_simplex_mixed_unitary_rank",
+      "statement": "∀ (w : Fin 2 → Fin 3 → ℝ), (∀ (t : Fin 2) (j : Fin 3), 0 < w t j) → ∑ t : Fin 2, ∑ j : Fin 3, w t j = 1 → SchurMixedUnitaryRank.IsCorrelationMatrix (SchurMixedUnitaryRank.mubChannelMatrix 3 w) ∧ (SchurMixedUnitaryRank.mubChannelMatrix 3 w).rank = 3 ∧ (SchurMixedUnitaryRank.hadamard (SchurMixedUnitaryRank.mubChannelMatrix 3 w) ((SchurMixedUnitaryRank.mubChannelMatrix 3 w).map star)).rank = 5 ∧ SchurMixedUnitaryRank.IsMixedUnitaryRank (SchurMixedUnitaryRank.mubChannelMatrix 3 w) (6 - max (SchurMixedUnitaryRank.minMultiplicity (w 0)) (SchurMixedUnitaryRank.minMultiplicity (w 1)))",
+      "statement_sha256": "cc8348a6aca4fcfee00ec79c005cad3d57a869a047917018706975d531581dfb"
+    },
+    {
+      "cast_targets": [
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "name": "SchurMixedUnitaryRank.zv02_odd_prime_mixed_unitary_rank",
+      "statement": "∀ (p : ℕ), Nat.Prime p → p ≠ 2 → SchurMixedUnitaryRank.CyclicPRootFinite p → ∃ (w : Fin (p - 1) → Fin p → ℚ), (∀ (t : Fin (p - 1)) (j : Fin p), 0 < w t j) ∧ ∑ t : Fin (p - 1), ∑ j : Fin p, w t j = 1 ∧ SchurMixedUnitaryRank.IsCorrelationMatrix (SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => ↑(w t j)) ∧ (SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => ↑(w t j)).rank = p ∧ (SchurMixedUnitaryRank.hadamard (SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => ↑(w t j)) ((SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => ↑(w t j)).map star)).rank = 2 * p - 1 ∧ SchurMixedUnitaryRank.IsMixedUnitaryRank (SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => ↑(w t j)) ((p - 1) ^ 2 + 1)",
+      "statement_sha256": "9daf0a6d762b3d87ac66734075a7197820caa40fcccaef72ce5dccccbb0dcc6b",
+      "statement_typed": "∀ (p : ℕ), Nat.Prime p → p ≠ 2 → SchurMixedUnitaryRank.CyclicPRootFinite p → ∃ (w : Fin (p - 1) → Fin p → ℚ), (∀ (t : Fin (p - 1)) (j : Fin p), 0 < w t j) ∧ ∑ t : Fin (p - 1), ∑ j : Fin p, w t j = 1 ∧ SchurMixedUnitaryRank.IsCorrelationMatrix (SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => (↑(w t j) : ℝ)) ∧ (SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => (↑(w t j) : ℝ)).rank = p ∧ (SchurMixedUnitaryRank.hadamard (SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => (↑(w t j) : ℝ)) ((SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => (↑(w t j) : ℝ)).map star)).rank = 2 * p - 1 ∧ SchurMixedUnitaryRank.IsMixedUnitaryRank (SchurMixedUnitaryRank.mubChannelMatrix p fun (t : Fin (p - 1)) (j : Fin p) => (↑(w t j) : ℝ)) ((p - 1) ^ 2 + 1)"
+    }
+  ]
+}
