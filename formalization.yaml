@@ -36,9 +36,9 @@ sources:
   - title: "Quadratic Mixed-Unitary Rank p^2 - 2p + 2 for Odd-Prime Schur Channels"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime"
+    id: "https://doi.org/10.5281/zenodo.25384504"
     type: paper
-    location: "https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime"
+    location: "https://doi.org/10.5281/zenodo.25384504"
     relationship: formalizes
     author_endorsement: participated
     note: "Companion catalog record (https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
