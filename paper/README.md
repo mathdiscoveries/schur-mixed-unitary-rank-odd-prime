@@ -5,9 +5,6 @@ These are the programs of the paper, with the files they read and write. The Lea
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
 | `paper/compute.py` | Hermetic verification and table-emission script for `schur-mixed-unitary-rank-odd-prime`. | Sections 1, 4, 5, 8 | 1 s |
-| `paper/figures/make_discovery_architecture.py` | Generate Section 1 Discovery & Proof Architecture schematic. | not named in the text | 2 s |
-| `paper/figures/make_hero.py` | Generate Page-1 wide hero banner for `schur-mixed-unitary-rank-odd-prime`. | not named in the text | 2 s |
-| `paper/figures/make_simplex_and_spectrum.py` | Generate body figure: p = 3 simplex rank strata and real-span singular-value cliff. | not named in the text | 2 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
@@ -16,10 +13,10 @@ The paper's list of its claims ties no statement to a program.
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and matplotlib, numpy.
+Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+They need Python 3 and no other package.
 
-These files belong to the edition 2026-12-21-v4 of the paper.
+These files belong to the edition 2026-12-26-v5 of the paper.
 
 ## Checksums
 
