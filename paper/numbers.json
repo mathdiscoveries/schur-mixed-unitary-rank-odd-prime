@@ -1,0 +1,2543 @@
+{
+  "checks": [
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,0}(0)",
+      "name": "p3_exact_unimod_1_0_0",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,0}(1)",
+      "name": "p3_exact_unimod_1_0_1",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,0}(2)",
+      "name": "p3_exact_unimod_1_0_2",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,0}(3)",
+      "name": "p3_exact_unimod_1_0_3",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,0}(4)",
+      "name": "p3_exact_unimod_1_0_4",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,0}(5)",
+      "name": "p3_exact_unimod_1_0_5",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,1}(0)",
+      "name": "p3_exact_unimod_1_1_0",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,1}(1)",
+      "name": "p3_exact_unimod_1_1_1",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,1}(2)",
+      "name": "p3_exact_unimod_1_1_2",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,1}(3)",
+      "name": "p3_exact_unimod_1_1_3",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,1}(4)",
+      "name": "p3_exact_unimod_1_1_4",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,1}(5)",
+      "name": "p3_exact_unimod_1_1_5",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,2}(0)",
+      "name": "p3_exact_unimod_1_2_0",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,2}(1)",
+      "name": "p3_exact_unimod_1_2_1",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,2}(2)",
+      "name": "p3_exact_unimod_1_2_2",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,2}(3)",
+      "name": "p3_exact_unimod_1_2_3",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,2}(4)",
+      "name": "p3_exact_unimod_1_2_4",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{1,2}(5)",
+      "name": "p3_exact_unimod_1_2_5",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,0}(0)",
+      "name": "p3_exact_unimod_2_0_0",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,0}(1)",
+      "name": "p3_exact_unimod_2_0_1",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,0}(2)",
+      "name": "p3_exact_unimod_2_0_2",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,0}(3)",
+      "name": "p3_exact_unimod_2_0_3",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,0}(4)",
+      "name": "p3_exact_unimod_2_0_4",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,0}(5)",
+      "name": "p3_exact_unimod_2_0_5",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,1}(0)",
+      "name": "p3_exact_unimod_2_1_0",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,1}(1)",
+      "name": "p3_exact_unimod_2_1_1",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,1}(2)",
+      "name": "p3_exact_unimod_2_1_2",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,1}(3)",
+      "name": "p3_exact_unimod_2_1_3",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,1}(4)",
+      "name": "p3_exact_unimod_2_1_4",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,1}(5)",
+      "name": "p3_exact_unimod_2_1_5",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,2}(0)",
+      "name": "p3_exact_unimod_2_2_0",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,2}(1)",
+      "name": "p3_exact_unimod_2_2_1",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,2}(2)",
+      "name": "p3_exact_unimod_2_2_2",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,2}(3)",
+      "name": "p3_exact_unimod_2_2_3",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,2}(4)",
+      "name": "p3_exact_unimod_2_2_4",
+      "ok": true
+    },
+    {
+      "detail": "exact modulus^2 == 1 for u_{2,2}(5)",
+      "name": "p3_exact_unimod_2_2_5",
+      "ok": true
+    },
+    {
+      "detail": "max error = 6.181e-16",
+      "name": "p3_exact_matches_numeric",
+      "ok": true
+    },
+    {
+      "detail": "exact identity sum_j E_{1,j} = sum_j E_{2,j} in Q(i, omega)",
+      "name": "p3_basis_exchange_exact",
+      "ok": true
+    },
+    {
+      "detail": "cyclic 3-root permutation 0",
+      "name": "cyc3_root_0",
+      "ok": true
+    },
+    {
+      "detail": "cyclic 3-root permutation 1",
+      "name": "cyc3_root_1",
+      "ok": true
+    },
+    {
+      "detail": "cyclic 3-root permutation 2",
+      "name": "cyc3_root_2",
+      "ok": true
+    },
+    {
+      "detail": "cyclic 3-root permutation 3",
+      "name": "cyc3_root_3",
+      "ok": true
+    },
+    {
+      "detail": "cyclic 3-root permutation 4",
+      "name": "cyc3_root_4",
+      "ok": true
+    },
+    {
+      "detail": "cyclic 3-root permutation 5",
+      "name": "cyc3_root_5",
+      "ok": true
+    },
+    {
+      "detail": "sum(w*) == 1",
+      "name": "p3_wstar_sum",
+      "ok": true
+    },
+    {
+      "detail": "sum(w_five) == 1",
+      "name": "p3_wfive_sum",
+      "ok": true
+    },
+    {
+      "detail": "5-term decomposition (1/5, 3/10, 3/10, 0, 1/10, 1/10) reproduces B_{w*} exactly",
+      "name": "p3_five_term_exact_match",
+      "ok": true
+    },
+    {
+      "detail": "B_{w*}[0,0] == 1",
+      "name": "p3_bstar_diag_0",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (0,0)",
+      "name": "p3_bstar_herm_0_0",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (0,1)",
+      "name": "p3_bstar_herm_0_1",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (0,2)",
+      "name": "p3_bstar_herm_0_2",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (0,3)",
+      "name": "p3_bstar_herm_0_3",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (0,4)",
+      "name": "p3_bstar_herm_0_4",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (0,5)",
+      "name": "p3_bstar_herm_0_5",
+      "ok": true
+    },
+    {
+      "detail": "B_{w*}[1,1] == 1",
+      "name": "p3_bstar_diag_1",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (1,0)",
+      "name": "p3_bstar_herm_1_0",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (1,1)",
+      "name": "p3_bstar_herm_1_1",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (1,2)",
+      "name": "p3_bstar_herm_1_2",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (1,3)",
+      "name": "p3_bstar_herm_1_3",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (1,4)",
+      "name": "p3_bstar_herm_1_4",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (1,5)",
+      "name": "p3_bstar_herm_1_5",
+      "ok": true
+    },
+    {
+      "detail": "B_{w*}[2,2] == 1",
+      "name": "p3_bstar_diag_2",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (2,0)",
+      "name": "p3_bstar_herm_2_0",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (2,1)",
+      "name": "p3_bstar_herm_2_1",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (2,2)",
+      "name": "p3_bstar_herm_2_2",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (2,3)",
+      "name": "p3_bstar_herm_2_3",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (2,4)",
+      "name": "p3_bstar_herm_2_4",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (2,5)",
+      "name": "p3_bstar_herm_2_5",
+      "ok": true
+    },
+    {
+      "detail": "B_{w*}[3,3] == 1",
+      "name": "p3_bstar_diag_3",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (3,0)",
+      "name": "p3_bstar_herm_3_0",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (3,1)",
+      "name": "p3_bstar_herm_3_1",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (3,2)",
+      "name": "p3_bstar_herm_3_2",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (3,3)",
+      "name": "p3_bstar_herm_3_3",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (3,4)",
+      "name": "p3_bstar_herm_3_4",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (3,5)",
+      "name": "p3_bstar_herm_3_5",
+      "ok": true
+    },
+    {
+      "detail": "B_{w*}[4,4] == 1",
+      "name": "p3_bstar_diag_4",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (4,0)",
+      "name": "p3_bstar_herm_4_0",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (4,1)",
+      "name": "p3_bstar_herm_4_1",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (4,2)",
+      "name": "p3_bstar_herm_4_2",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (4,3)",
+      "name": "p3_bstar_herm_4_3",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (4,4)",
+      "name": "p3_bstar_herm_4_4",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (4,5)",
+      "name": "p3_bstar_herm_4_5",
+      "ok": true
+    },
+    {
+      "detail": "B_{w*}[5,5] == 1",
+      "name": "p3_bstar_diag_5",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (5,0)",
+      "name": "p3_bstar_herm_5_0",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (5,1)",
+      "name": "p3_bstar_herm_5_1",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (5,2)",
+      "name": "p3_bstar_herm_5_2",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (5,3)",
+      "name": "p3_bstar_herm_5_3",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (5,4)",
+      "name": "p3_bstar_herm_5_4",
+      "ok": true
+    },
+    {
+      "detail": "Hermitian entry (5,5)",
+      "name": "p3_bstar_herm_5_5",
+      "ok": true
+    },
+    {
+      "detail": "min remaining diag = 5.551e-17",
+      "name": "p3_wstar_psd",
+      "ok": true
+    },
+    {
+      "detail": "exact Q(i,omega) rank(B_w*) = 3",
+      "name": "p3_wstar_choi_rank",
+      "ok": true
+    },
+    {
+      "detail": "exact Q(i,omega) rank(B_w* o conj(B_w*)) = 5",
+      "name": "p3_wstar_opsys_rank",
+      "ok": true
+    },
+    {
+      "detail": "support(w_five) = 5",
+      "name": "p3_wstar_five_support",
+      "ok": true
+    },
+    {
+      "detail": "Uniform centre",
+      "name": "p3_profile_sum_Uniform centre",
+      "ok": true
+    },
+    {
+      "detail": "Uniform centre: exact r=3",
+      "name": "p3_profile_r_Uniform centre",
+      "ok": true
+    },
+    {
+      "detail": "Uniform centre: exact s=5",
+      "name": "p3_profile_s_Uniform centre",
+      "ok": true
+    },
+    {
+      "detail": "Uniform centre: 3 vs 3",
+      "name": "p3_profile_formula_Uniform centre",
+      "ok": true
+    },
+    {
+      "detail": "One-row minimum tie",
+      "name": "p3_profile_sum_One-row minimum tie",
+      "ok": true
+    },
+    {
+      "detail": "One-row minimum tie: exact r=3",
+      "name": "p3_profile_r_One-row minimum tie",
+      "ok": true
+    },
+    {
+      "detail": "One-row minimum tie: exact s=5",
+      "name": "p3_profile_s_One-row minimum tie",
+      "ok": true
+    },
+    {
+      "detail": "One-row minimum tie: 4 vs 4",
+      "name": "p3_profile_formula_One-row minimum tie",
+      "ok": true
+    },
+    {
+      "detail": "Both-row minimum tie",
+      "name": "p3_profile_sum_Both-row minimum tie",
+      "ok": true
+    },
+    {
+      "detail": "Both-row minimum tie: exact r=3",
+      "name": "p3_profile_r_Both-row minimum tie",
+      "ok": true
+    },
+    {
+      "detail": "Both-row minimum tie: exact s=5",
+      "name": "p3_profile_s_Both-row minimum tie",
+      "ok": true
+    },
+    {
+      "detail": "Both-row minimum tie: 4 vs 4",
+      "name": "p3_profile_formula_Both-row minimum tie",
+      "ok": true
+    },
+    {
+      "detail": "Explicit rank-$5$ witness",
+      "name": "p3_profile_sum_Explicit rank-$5$ witness",
+      "ok": true
+    },
+    {
+      "detail": "Explicit rank-$5$ witness: exact r=3",
+      "name": "p3_profile_r_Explicit rank-$5$ witness",
+      "ok": true
+    },
+    {
+      "detail": "Explicit rank-$5$ witness: exact s=5",
+      "name": "p3_profile_s_Explicit rank-$5$ witness",
+      "ok": true
+    },
+    {
+      "detail": "Explicit rank-$5$ witness: 5 vs 5",
+      "name": "p3_profile_formula_Explicit rank-$5$ witness",
+      "ok": true
+    },
+    {
+      "detail": "Boundary ($w \\not> 0$)",
+      "name": "p3_profile_sum_Boundary ($w \\not> 0$)",
+      "ok": true
+    },
+    {
+      "detail": "Boundary ($w \\not> 0$): exact r=3",
+      "name": "p3_profile_r_Boundary ($w \\not> 0$)",
+      "ok": true
+    },
+    {
+      "detail": "Boundary ($w \\not> 0$): exact s=5",
+      "name": "p3_profile_s_Boundary ($w \\not> 0$)",
+      "ok": true
+    },
+    {
+      "detail": "boundary drop to 4",
+      "name": "p3_boundary_drop_Boundary ($w \\not> 0$)",
+      "ok": true
+    },
+    {
+      "detail": "p=3 err=2.220e-16",
+      "name": "unimod_p3",
+      "ok": true
+    },
+    {
+      "detail": "p=3 exact_int_rank=5 max_num_diff=5.329e-15",
+      "name": "exact_int_gram_spectrum_p3",
+      "ok": true
+    },
+    {
+      "detail": "p=3 rank=5 expected=5",
+      "name": "span_dim_p3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.591e-16",
+      "name": "fourier_p3_t1_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.118e-16",
+      "name": "fourier_p3_t1_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p3_t1_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.170e-16",
+      "name": "fourier_p3_t2_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p3_t2_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.591e-16",
+      "name": "fourier_p3_t2_d2",
+      "ok": true
+    },
+    {
+      "detail": "p=3 r=3",
+      "name": "choi_rank_p3",
+      "ok": true
+    },
+    {
+      "detail": "p=3 s=5",
+      "name": "opsys_rank_p3",
+      "ok": true
+    },
+    {
+      "detail": "p=3",
+      "name": "quad_formula_p3",
+      "ok": true
+    },
+    {
+      "detail": "p=5 err=2.220e-16",
+      "name": "unimod_p5",
+      "ok": true
+    },
+    {
+      "detail": "p=5 exact_int_rank=17 max_num_diff=1.421e-14",
+      "name": "exact_int_gram_spectrum_p5",
+      "ok": true
+    },
+    {
+      "detail": "p=5 rank=17 expected=17",
+      "name": "span_dim_p5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.220e-16",
+      "name": "fourier_p5_t1_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p5_t1_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p5_t1_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p5_t1_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p5_t1_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.220e-16",
+      "name": "fourier_p5_t2_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p5_t2_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.264e-16",
+      "name": "fourier_p5_t2_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.264e-16",
+      "name": "fourier_p5_t2_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p5_t2_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.220e-16",
+      "name": "fourier_p5_t3_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.264e-16",
+      "name": "fourier_p5_t3_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p5_t3_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p5_t3_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.264e-16",
+      "name": "fourier_p5_t3_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.220e-16",
+      "name": "fourier_p5_t4_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p5_t4_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p5_t4_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p5_t4_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.241e-16",
+      "name": "fourier_p5_t4_d4",
+      "ok": true
+    },
+    {
+      "detail": "p=5 r=5",
+      "name": "choi_rank_p5",
+      "ok": true
+    },
+    {
+      "detail": "p=5 s=9",
+      "name": "opsys_rank_p5",
+      "ok": true
+    },
+    {
+      "detail": "p=5",
+      "name": "quad_formula_p5",
+      "ok": true
+    },
+    {
+      "detail": "p=7 err=8.882e-16",
+      "name": "unimod_p7",
+      "ok": true
+    },
+    {
+      "detail": "p=7 exact_int_rank=37 max_num_diff=1.990e-13",
+      "name": "exact_int_gram_spectrum_p7",
+      "ok": true
+    },
+    {
+      "detail": "p=7 rank=37 expected=37",
+      "name": "span_dim_p7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.441e-16",
+      "name": "fourier_p7_t1_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.578e-16",
+      "name": "fourier_p7_t1_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p7_t1_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p7_t1_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p7_t1_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p7_t1_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p7_t1_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.441e-16",
+      "name": "fourier_p7_t2_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p7_t2_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.983e-16",
+      "name": "fourier_p7_t2_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.947e-16",
+      "name": "fourier_p7_t2_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.947e-16",
+      "name": "fourier_p7_t2_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.743e-16",
+      "name": "fourier_p7_t2_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p7_t2_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.441e-16",
+      "name": "fourier_p7_t3_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p7_t3_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p7_t3_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.001e-16",
+      "name": "fourier_p7_t3_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.001e-16",
+      "name": "fourier_p7_t3_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p7_t3_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.441e-16",
+      "name": "fourier_p7_t3_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.220e-16",
+      "name": "fourier_p7_t4_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p7_t4_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p7_t4_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.983e-16",
+      "name": "fourier_p7_t4_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p7_t4_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.880e-16",
+      "name": "fourier_p7_t4_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.009e-16",
+      "name": "fourier_p7_t4_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.220e-16",
+      "name": "fourier_p7_t5_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p7_t5_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.001e-16",
+      "name": "fourier_p7_t5_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p7_t5_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p7_t5_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.001e-16",
+      "name": "fourier_p7_t5_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p7_t5_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.441e-16",
+      "name": "fourier_p7_t6_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.001e-16",
+      "name": "fourier_p7_t6_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p7_t6_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p7_t6_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p7_t6_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p7_t6_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.001e-16",
+      "name": "fourier_p7_t6_d6",
+      "ok": true
+    },
+    {
+      "detail": "p=7 r=7",
+      "name": "choi_rank_p7",
+      "ok": true
+    },
+    {
+      "detail": "p=7 s=13",
+      "name": "opsys_rank_p7",
+      "ok": true
+    },
+    {
+      "detail": "p=7",
+      "name": "quad_formula_p7",
+      "ok": true
+    },
+    {
+      "detail": "p=11 err=5.551e-16",
+      "name": "unimod_p11",
+      "ok": true
+    },
+    {
+      "detail": "p=11 exact_int_rank=101 max_num_diff=1.705e-13",
+      "name": "exact_int_gram_spectrum_p11",
+      "ok": true
+    },
+    {
+      "detail": "p=11 rank=101 expected=101",
+      "name": "span_dim_p11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.039e-16",
+      "name": "fourier_p11_t1_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t1_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t1_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t1_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t1_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.498e-16",
+      "name": "fourier_p11_t1_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.498e-16",
+      "name": "fourier_p11_t1_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t1_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t1_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p11_t1_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t1_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=9.522e-17",
+      "name": "fourier_p11_t2_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p11_t2_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t2_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t2_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t2_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t2_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t2_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.570e-16",
+      "name": "fourier_p11_t2_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p11_t2_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t2_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p11_t2_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=9.641e-17",
+      "name": "fourier_p11_t3_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t3_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t3_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t3_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t3_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p11_t3_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p11_t3_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t3_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.331e-16",
+      "name": "fourier_p11_t3_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t3_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t3_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=9.940e-17",
+      "name": "fourier_p11_t4_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t4_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t4_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t4_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t4_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t4_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p11_t4_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.289e-16",
+      "name": "fourier_p11_t4_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t4_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t4_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t4_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=9.305e-17",
+      "name": "fourier_p11_t5_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t5_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t5_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t5_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t5_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t5_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t5_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t5_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t5_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t5_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t5_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.029e-16",
+      "name": "fourier_p11_t6_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t6_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.554e-16",
+      "name": "fourier_p11_t6_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t6_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t6_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t6_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t6_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t6_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t6_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.554e-16",
+      "name": "fourier_p11_t6_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.331e-16",
+      "name": "fourier_p11_t6_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=8.074e-17",
+      "name": "fourier_p11_t7_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t7_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t7_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t7_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.554e-16",
+      "name": "fourier_p11_t7_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t7_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t7_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t7_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t7_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t7_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t7_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=9.027e-17",
+      "name": "fourier_p11_t8_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t8_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t8_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t8_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t8_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t8_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.989e-16",
+      "name": "fourier_p11_t8_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p11_t8_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t8_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t8_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t8_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.016e-16",
+      "name": "fourier_p11_t9_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t9_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t9_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t9_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.578e-16",
+      "name": "fourier_p11_t9_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t9_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t9_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p11_t9_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t9_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.776e-16",
+      "name": "fourier_p11_t9_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t9_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.029e-16",
+      "name": "fourier_p11_t10_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t10_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t10_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.554e-16",
+      "name": "fourier_p11_t10_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t10_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t10_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t10_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p11_t10_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.554e-16",
+      "name": "fourier_p11_t10_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t10_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.483e-16",
+      "name": "fourier_p11_t10_d10",
+      "ok": true
+    },
+    {
+      "detail": "p=11 r=11",
+      "name": "choi_rank_p11",
+      "ok": true
+    },
+    {
+      "detail": "p=11 s=21",
+      "name": "opsys_rank_p11",
+      "ok": true
+    },
+    {
+      "detail": "p=11",
+      "name": "quad_formula_p11",
+      "ok": true
+    },
+    {
+      "detail": "p=13 err=8.882e-16",
+      "name": "unimod_p13",
+      "ok": true
+    },
+    {
+      "detail": "p=13 exact_int_rank=145 max_num_diff=2.274e-13",
+      "name": "exact_int_gram_spectrum_p13",
+      "ok": true
+    },
+    {
+      "detail": "p=13 rank=145 expected=145",
+      "name": "span_dim_p13",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.558e-16",
+      "name": "fourier_p13_t1_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=8.327e-16",
+      "name": "fourier_p13_t1_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.901e-16",
+      "name": "fourier_p13_t1_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t1_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.090e-16",
+      "name": "fourier_p13_t1_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t1_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t1_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p13_t1_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.140e-16",
+      "name": "fourier_p13_t1_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p13_t1_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t1_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t1_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.468e-16",
+      "name": "fourier_p13_t1_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.759e-16",
+      "name": "fourier_p13_t2_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=6.280e-16",
+      "name": "fourier_p13_t2_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t2_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t2_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.041e-16",
+      "name": "fourier_p13_t2_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t2_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.788e-16",
+      "name": "fourier_p13_t2_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t2_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p13_t2_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t2_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p13_t2_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.788e-16",
+      "name": "fourier_p13_t2_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.109e-16",
+      "name": "fourier_p13_t2_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.220e-16",
+      "name": "fourier_p13_t3_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.090e-16",
+      "name": "fourier_p13_t3_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t3_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.468e-16",
+      "name": "fourier_p13_t3_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t3_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t3_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p13_t3_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.118e-16",
+      "name": "fourier_p13_t3_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.578e-16",
+      "name": "fourier_p13_t3_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t3_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=8.327e-16",
+      "name": "fourier_p13_t3_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p13_t3_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p13_t3_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.812e-16",
+      "name": "fourier_p13_t4_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t4_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p13_t4_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t4_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.724e-16",
+      "name": "fourier_p13_t4_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.775e-16",
+      "name": "fourier_p13_t4_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.468e-16",
+      "name": "fourier_p13_t4_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=8.327e-16",
+      "name": "fourier_p13_t4_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.775e-16",
+      "name": "fourier_p13_t4_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p13_t4_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t4_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.090e-16",
+      "name": "fourier_p13_t4_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t4_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.722e-16",
+      "name": "fourier_p13_t5_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t5_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.336e-16",
+      "name": "fourier_p13_t5_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.979e-16",
+      "name": "fourier_p13_t5_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.109e-16",
+      "name": "fourier_p13_t5_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.336e-16",
+      "name": "fourier_p13_t5_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t5_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.608e-16",
+      "name": "fourier_p13_t5_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p13_t5_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=6.280e-16",
+      "name": "fourier_p13_t5_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.578e-16",
+      "name": "fourier_p13_t5_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t5_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p13_t5_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.580e-16",
+      "name": "fourier_p13_t6_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.441e-16",
+      "name": "fourier_p13_t6_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t6_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=6.280e-16",
+      "name": "fourier_p13_t6_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p13_t6_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p13_t6_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p13_t6_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t6_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t6_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p13_t6_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=6.280e-16",
+      "name": "fourier_p13_t6_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.608e-16",
+      "name": "fourier_p13_t6_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t6_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.377e-16",
+      "name": "fourier_p13_t7_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.886e-16",
+      "name": "fourier_p13_t7_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=6.280e-16",
+      "name": "fourier_p13_t7_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.722e-16",
+      "name": "fourier_p13_t7_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t7_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.041e-16",
+      "name": "fourier_p13_t7_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p13_t7_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.336e-16",
+      "name": "fourier_p13_t7_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.309e-16",
+      "name": "fourier_p13_t7_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.579e-16",
+      "name": "fourier_p13_t7_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t7_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=6.280e-16",
+      "name": "fourier_p13_t7_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t7_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.497e-16",
+      "name": "fourier_p13_t8_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t8_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.886e-16",
+      "name": "fourier_p13_t8_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.664e-16",
+      "name": "fourier_p13_t8_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t8_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p13_t8_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.109e-16",
+      "name": "fourier_p13_t8_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.109e-16",
+      "name": "fourier_p13_t8_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.710e-16",
+      "name": "fourier_p13_t8_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.511e-16",
+      "name": "fourier_p13_t8_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t8_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.041e-16",
+      "name": "fourier_p13_t8_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.336e-16",
+      "name": "fourier_p13_t8_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.566e-16",
+      "name": "fourier_p13_t9_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.579e-16",
+      "name": "fourier_p13_t9_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t9_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.090e-16",
+      "name": "fourier_p13_t9_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.468e-16",
+      "name": "fourier_p13_t9_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.118e-16",
+      "name": "fourier_p13_t9_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.664e-16",
+      "name": "fourier_p13_t9_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.331e-16",
+      "name": "fourier_p13_t9_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p13_t9_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=8.327e-16",
+      "name": "fourier_p13_t9_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.979e-16",
+      "name": "fourier_p13_t9_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p13_t9_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.578e-16",
+      "name": "fourier_p13_t9_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.540e-16",
+      "name": "fourier_p13_t10_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t10_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.468e-16",
+      "name": "fourier_p13_t10_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p13_t10_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.901e-16",
+      "name": "fourier_p13_t10_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.090e-16",
+      "name": "fourier_p13_t10_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p13_t10_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p13_t10_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.965e-16",
+      "name": "fourier_p13_t10_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.118e-16",
+      "name": "fourier_p13_t10_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t10_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.850e-16",
+      "name": "fourier_p13_t10_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t10_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=1.526e-16",
+      "name": "fourier_p13_t11_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.661e-16",
+      "name": "fourier_p13_t11_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.578e-16",
+      "name": "fourier_p13_t11_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.336e-16",
+      "name": "fourier_p13_t11_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.441e-16",
+      "name": "fourier_p13_t11_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p13_t11_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.309e-16",
+      "name": "fourier_p13_t11_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.041e-16",
+      "name": "fourier_p13_t11_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=6.280e-16",
+      "name": "fourier_p13_t11_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t11_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.579e-16",
+      "name": "fourier_p13_t11_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.551e-16",
+      "name": "fourier_p13_t11_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t11_d12",
+      "ok": true
+    },
+    {
+      "detail": "ferr=2.220e-16",
+      "name": "fourier_p13_t12_d0",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.724e-16",
+      "name": "fourier_p13_t12_d1",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.856e-16",
+      "name": "fourier_p13_t12_d2",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.757e-16",
+      "name": "fourier_p13_t12_d3",
+      "ok": true
+    },
+    {
+      "detail": "ferr=3.554e-16",
+      "name": "fourier_p13_t12_d4",
+      "ok": true
+    },
+    {
+      "detail": "ferr=7.468e-16",
+      "name": "fourier_p13_t12_d5",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.090e-16",
+      "name": "fourier_p13_t12_d6",
+      "ok": true
+    },
+    {
+      "detail": "ferr=5.090e-16",
+      "name": "fourier_p13_t12_d7",
+      "ok": true
+    },
+    {
+      "detail": "ferr=6.004e-16",
+      "name": "fourier_p13_t12_d8",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t12_d9",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.475e-16",
+      "name": "fourier_p13_t12_d10",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t12_d11",
+      "ok": true
+    },
+    {
+      "detail": "ferr=4.003e-16",
+      "name": "fourier_p13_t12_d12",
+      "ok": true
+    },
+    {
+      "detail": "p=13 r=13",
+      "name": "choi_rank_p13",
+      "ok": true
+    },
+    {
+      "detail": "p=13 s=25",
+      "name": "opsys_rank_p13",
+      "ok": true
+    },
+    {
+      "detail": "p=13",
+      "name": "quad_formula_p13",
+      "ok": true
+    },
+    {
+      "detail": "sum(w5) == 1",
+      "name": "p5_w5_sum",
+      "ok": true
+    },
+    {
+      "detail": "support=17 via shift (-1,-1,-1,+3)/36",
+      "name": "p5_explicit_17_mub_decomp",
+      "ok": true
+    },
+    {
+      "detail": "checked 4845 4-zero subsets, feasible=0",
+      "name": "p5_no_16_mub_decomp",
+      "ok": true
+    },
+    {
+      "detail": "min_piv=18.0000, max_rem=7.390e-12",
+      "name": "gram_pivot_gap_clean",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "p3SimplexRows": "Uniform centre & $(1,1,1,\\,1,1,1)/6$ & $(3, 3)$ & $3$ & $5$ & $3$ & $3$ \\\\\nOne-row minimum tie & $(1,1,3,\\,1,2,2)/10$ & $(2, 1)$ & $3$ & $5$ & $4$ & $4$ \\\\\nBoth-row minimum tie & $(1,1,3,\\,1,1,3)/10$ & $(2, 2)$ & $3$ & $5$ & $4$ & $4$ \\\\\nExplicit rank-$5$ witness & $(1,2,2,\\,1,2,2)/10$ & $(1, 1)$ & $3$ & $5$ & $5$ & $5$ \\\\\nBoundary ($w \\not> 0$) & $(0,1,1,\\,0,1,1)/4$ & $(1, 1)$ & $3$ & $5$ & n/a ($w \\not> 0$) & $4$ \\\\",
+    "primeScalingRows": "$3$ & $6$ & $6$ & $5$ & $4$ & $5$ & $6$ & $1$ \\\\\n$5$ & $10$ & $20$ & $9$ & $8$ & $17$ & $20$ & $3$ \\\\\n$7$ & $14$ & $42$ & $13$ & --- & $37$ & $42$ & $5$ \\\\\n$11$ & $22$ & $110$ & $21$ & --- & $101$ & $110$ & $9$ \\\\\n$13$ & $26$ & $156$ & $25$ & --- & $145$ & $156$ & $11$ \\\\"
+  },
+  "values": {
+    "atomsP5": {
+      "auxiliary": false,
+      "key": "atomsP5",
+      "note": "p(p - 1) at p = 5",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "heUbP13": {
+      "auxiliary": false,
+      "key": "heUbP13",
+      "note": "p^2 - p at p = 13",
+      "ratio": null,
+      "raw": "156",
+      "tex": "156",
+      "word": "one hundred fifty-six"
+    },
+    "heUbP5": {
+      "auxiliary": false,
+      "key": "heUbP5",
+      "note": "p^2 - p at p = 5",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "heUbP7": {
+      "auxiliary": false,
+      "key": "heUbP7",
+      "note": "p^2 - p at p = 7",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "linearP5": {
+      "auxiliary": false,
+      "key": "linearP5",
+      "note": "Girard et al. Example 17 bound 2p - 2 at p = 5 (prime-power d = 4)",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "opsysP5": {
+      "auxiliary": false,
+      "key": "opsysP5",
+      "note": "2p - 1 at p = 5",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "p3AtomEntriesCount": {
+      "auxiliary": false,
+      "key": "p3AtomEntriesCount",
+      "note": "6 atoms x 6 entries = 36 exact Q(i, omega) unimodular entries at p = 3",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "p3CyclicRootsCount": {
+      "auxiliary": false,
+      "key": "p3CyclicRootsCount",
+      "note": "exact count of cyclic 3-roots",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "p5FourSubsetsCount": {
+      "auxiliary": false,
+      "key": "p5FourSubsetsCount",
+      "note": "C(20, 4) = 4845 4-zero MUB subsets at p = 5",
+      "ratio": null,
+      "raw": "4845",
+      "tex": "4845",
+      "word": "four thousand eight hundred forty-five"
+    },
+    "p5WitnessDenom": {
+      "auxiliary": false,
+      "key": "p5WitnessDenom",
+      "note": "denominator of explicit p = 5 weight vector (1,2,2,2,2)/36 per basis",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "primeCountChecked": {
+      "auxiliary": false,
+      "key": "primeCountChecked",
+      "note": "number of odd primes verified numerically",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "quadLbP13": {
+      "auxiliary": false,
+      "key": "quadLbP13",
+      "note": "p^2 - 2p + 2 at p = 13",
+      "ratio": null,
+      "raw": "145",
+      "tex": "145",
+      "word": "one hundred forty-five"
+    },
+    "quadLbP5": {
+      "auxiliary": false,
+      "key": "quadLbP5",
+      "note": "p^2 - 2p + 2 at p = 5",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "quadLbP7": {
+      "auxiliary": false,
+      "key": "quadLbP7",
+      "note": "p^2 - 2p + 2 at p = 7",
+      "ratio": null,
+      "raw": "37",
+      "tex": "37",
+      "word": "thirty-seven"
+    }
+  }
+}
