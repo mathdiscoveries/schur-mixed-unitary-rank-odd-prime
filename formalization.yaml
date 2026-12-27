@@ -199,6 +199,25 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "arXiv:2611.06917v1 (2026). Theorem 3 reports a computer-assisted classification of all sets of mutually unbiased bases in dimension six, none with four or more bases; cited in the companion preprint for the d = 6 entry of the Example 17 comparison table. Pages 1-2 and 6-7 read directly; interval-arithmetic certificates not replayed. No Lean declaration depends on it."
+  - title: "Notes About the Carathéodory Number"
+    authors:
+      - "Imre Bárány"
+      - "Roman Karasev"
+    id: "doi:10.1007/s00454-012-9439-z"
+    type: paper
+    location: "https://arxiv.org/abs/1112.5942"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Discrete Comput. Geom. 48 (2012), 783-792; arXiv:1112.5942v1. Theorem 1.5 states the Fenchel-Bunt theorem used in the paper's written remark on He's upper bound; not used in Lean. Full arXiv PDF checked."
+  - title: "Quadratic growth of the mixed-unitary rank of quantum channels"
+    authors:
+      - "Jérôme Nicolas"
+    id: "doi:10.13140/RG.2.2.20559.52648"
+    type: paper
+    location: "https://doi.org/10.13140/RG.2.2.20559.52648"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Preprint; DOI registered 2026-12-17. Text not read."
 
 related_formalizations:
   - id: "https://github.com/facebookresearch/atlas-lean/pull/45897"
