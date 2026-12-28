@@ -5,6 +5,17 @@ Authors: Tyler B. Hughes
 -/
 module
 public import SchurMixedUnitaryRank.Defs
+public import Mathlib.Algebra.Order.Star.Rat
+public import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.LinearAlgebra.Dimension.Finite
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Module
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
 
 /-!
 # Schur Channels, Toroidal Decompositions, Carathéodory Reduction, and Hyperplane Avoidance

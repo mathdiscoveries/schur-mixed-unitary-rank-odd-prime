@@ -4,7 +4,11 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Tyler B. Hughes
 -/
 module
-public import Mathlib
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Palomar Challenge: Quadratic Mixed-Unitary Rank `p² - 2p + 2` for Odd-Prime Schur Channels
@@ -46,9 +50,10 @@ def HasMixedUnitaryDecomp {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) :
     (∀ X : Matrix (Fin n) (Fin n) ℂ,
       hadamard B X = ∑ a : Fin N, (w a : ℂ) • (U a * X * (U a)ᴴ))
 
-/-- A matrix `B` admits a toroidal decomposition of length `N`: a convex
-combination with strictly positive weights of rank-1 unimodular outer products
-`x_a x_a^*`. -/
+/-- A toroidal decomposition of length `N` expresses `B` as a convex combination of
+`N` outer products `x_a x_a^*` of unimodular vectors with strictly positive weights.
+Each outer product has rank one for `n ≥ 1`. Under the empty-matrix convention
+for `n = 0`, each has rank zero. -/
 def HasToroidalDecomp {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) : Prop :=
   ∃ (w : Fin N → ℝ) (x : Fin N → Fin n → ℂ),
     (∀ a, 0 < w a) ∧
@@ -64,7 +69,8 @@ def IsMixedUnitaryRank {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) : Pr
 noncomputable def zeta (p : ℕ) : ℂ :=
   Complex.exp (2 * Real.pi * Complex.I / (p : ℂ))
 
-/-- Quadratic-phase MUB vector `v_{t, j}(z) = ζ_p^{t z² + j z}` on `Fin p`. -/
+/-- Unnormalized quadratic chirp `v_{t, j}(z) = ζ_p^{t z² + j z}` on `Fin p`.
+For an odd prime `p` and `1 ≤ t < p`, divide by `√p` and take `0 ≤ j < p` to obtain the basis. -/
 noncomputable def mubVec (p t j : ℕ) : Fin p → ℂ :=
   fun z => (zeta p) ^ (t * z.val ^ 2 + j * z.val)
 
@@ -81,7 +87,8 @@ noncomputable def qFrame (p : ℕ) : Matrix (Fin p) (Fin (2 * p)) ℂ :=
 noncomputable def mubAtomVec (p t j : ℕ) : Fin (2 * p) → ℂ :=
   fun m => ∑ z : Fin p, star (qFrame p z m) * mubVec p t j z
 
-/-- The `2p × 2p` rank-1 correlation matrix atom `E_{t, j} = u_{t, j} u_{t, j}^*`. -/
+/-- The `2p × 2p` outer product `E_{t, j} = u_{t, j} u_{t, j}^*`. For an odd prime `p` and
+`1 ≤ t < p` it is a rank-1 correlation matrix. -/
 noncomputable def mubAtomMat (p t j : ℕ) : Matrix (Fin (2 * p)) (Fin (2 * p)) ℂ :=
   Matrix.vecMulVec (mubAtomVec p t j) (star (mubAtomVec p t j))
 

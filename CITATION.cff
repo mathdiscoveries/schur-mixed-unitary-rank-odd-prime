@@ -14,7 +14,9 @@ abstract: >-
   quadratic mixed-unitary rank p^2 - 2p + 2 for Choi-rank-p Schur channels on
   M_{2p}(C) constructed with strictly positive rational weights for every odd
   prime p, together with the closed-form expression 6 - max(mu_1, mu_2)
-  for every strictly positive real probability array at p = 3 and an explicit rational-weight Choi-rank-3 witness
+  for every strictly positive real 2 x 3 probability array at p = 3, where mu_1
+  and mu_2 count the entries that attain the minimum of each row, and an explicit
+  rational-weight Choi-rank-3 witness
   attaining mixed-unitary rank 5 at p = 3. Proves 6 tracked compared statements
   (2 core theorems: 1 unconditional, 1 conditional on CyclicPRootFinite p; plus
   4 unconditional supporting statements, i.e., 5 of 6 tracked statements

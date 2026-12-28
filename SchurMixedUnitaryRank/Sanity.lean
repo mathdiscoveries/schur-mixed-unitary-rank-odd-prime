@@ -4,7 +4,13 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Tyler B. Hughes
 -/
 module
-public import Challenge
+public import SchurMixedUnitaryRank.Main
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Sanity Tests and Hypothesis-Satisfiability Witnesses
@@ -14,6 +20,8 @@ Covers affirmative and negative tests for all 14 specification definitions in
 binder-bearing compared theorem (`schur_mixed_unitary_iff_toroidal`,
 `mub_atoms_unimodular`, `mub_span_finrank_eq`,
 `zv01_p3_simplex_mixed_unitary_rank`, `zv02_odd_prime_mixed_unitary_rank`).
+For `zv02_odd_prime_mixed_unitary_rank` there are two witnesses: one meets every hypothesis,
+the other leaves out the cited `CyclicPRootFinite p`.
 -/
 
 @[expose] public section
@@ -236,8 +244,9 @@ theorem cyclicPRootFinite_pos : CyclicPRootFinite 3 := by
   · exact hroot (z 1) (sub_eq_zero.mp (by simpa using (hpoly (z 1)).symm))
   · exact hroot (z 2) (sub_eq_zero.mp (by simpa using (hpoly (z 2)).symm))
 
-/-- Negative test for `CyclicPRootFinite`: `p = 4` has infinitely many cyclic 4-roots
-via Backelin's 1-parameter family `(t, t⁻¹, -t, -t⁻¹)`. -/
+/-- Negative test for `CyclicPRootFinite` at length four, a case of Backelin's result
+as quoted in Führ and Rzeszotnik, Section 1, p. 3. We use `(t, t⁻¹, -t, -t⁻¹)` with
+`t = n + 1` for natural `n`. -/
 theorem cyclicPRootFinite_neg : ¬ CyclicPRootFinite 4 := by
   intro hfin
   let fam : ℕ → Fin 4 → ℂ := fun n i =>
@@ -315,8 +324,16 @@ theorem zv01_p3_simplex_mixed_unitary_rank_nonvacuous :
   · intro t j; unfold zv01WitnessWeights; split_ifs <;> norm_num
   · simp [Fin.sum_univ_three, zv01WitnessWeights]; norm_num
 
+/-- All hypotheses of `zv02_odd_prime_mixed_unitary_rank` hold together at `p = 3`, the cited
+`CyclicPRootFinite 3` included. -/
 theorem zv02_odd_prime_mixed_unitary_rank_nonvacuous :
     ∃ (p : ℕ) (_ : p.Prime) (_ : p ≠ 2) (_ : CyclicPRootFinite p), True :=
   ⟨3, Nat.prime_three, by decide, cyclicPRootFinite_pos, trivial⟩
+
+/-- The hypotheses of `zv02_odd_prime_mixed_unitary_rank` other than the cited
+`CyclicPRootFinite p` hold together at `p = 3`. -/
+theorem zv02_odd_prime_mixed_unitary_rank_other_hypotheses :
+    ∃ (p : ℕ) (_ : p.Prime) (_ : p ≠ 2), True :=
+  ⟨3, Nat.prime_three, by decide, trivial⟩
 
 end SchurMixedUnitaryRank.Sanity

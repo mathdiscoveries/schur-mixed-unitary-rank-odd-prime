@@ -137,13 +137,6 @@
       "kind": "nat_truncating_sub"
     },
     {
-      "declaration": "SchurMixedUnitaryRank.hadamard",
-      "details": [
-        "Matrix.hadamard"
-      ],
-      "kind": "shadows_library_name"
-    },
-    {
       "declaration": "SchurMixedUnitaryRank.mubChannelMatrix",
       "details": [
         "HSub.hSub at Nat"

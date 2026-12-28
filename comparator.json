@@ -14,5 +14,6 @@
     "propext",
     "Classical.choice",
     "Quot.sound"
-  ]
+  ],
+  "enable_nanoda": false
 }

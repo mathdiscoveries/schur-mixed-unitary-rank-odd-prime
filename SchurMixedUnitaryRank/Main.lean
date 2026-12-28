@@ -5,15 +5,26 @@ Authors: Tyler B. Hughes
 -/
 module
 public import SchurMixedUnitaryRank.MubFourier
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Module
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Main Theorems: `ZV01` (`p = 3` Simplex Formula & Explicit Witness) and `ZV02` (All Odd Primes)
 
 Proves:
-1. `cyclicPRootFinite_three` (unconditional Vieta proof that cyclic 3-roots are the 6 permutations
-   of `{1, ζ_3, ζ_3²}`).
+1. `cyclicPRootFinite_three` (unconditional proof that there are finitely many cyclic 3-roots). It
+   rests on `cyclic3_root_classification`, which shows by Vieta's formulas that every cyclic 3-root
+   is a permutation of `(1, ζ_3, ζ_3²)`.
 2. `zv01_p3_simplex_mixed_unitary_rank` (Theorem 4 — unconditional exact formula
-   `6 - max (minMultiplicity (w 0)) (minMultiplicity (w 1))` on `w > 0`).
+   `6 - max (minMultiplicity (w 0)) (minMultiplicity (w 1))` for every strictly
+   positive real `2 × 3` array `w` with sum `1`).
 3. `zv01_p3_explicit_rank_five` (Theorem 5 — unconditional explicit rational witness
    `(1, 2, 2, 1, 2, 2) / 10` attaining mixed-unitary rank `5`).
 4. `zv02_odd_prime_mixed_unitary_rank` (Theorem 6 — all odd primes `p`, parameterized solely by

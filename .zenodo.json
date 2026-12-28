@@ -1,7 +1,7 @@
 {
   "title": "SchurMixedUnitaryRank: Quadratic Mixed-Unitary Rank p^2 - 2p + 2 for Odd-Prime Schur Channels",
   "upload_type": "software",
-  "description": "Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization establishing quadratic mixed-unitary rank p^2 - 2p + 2 for Choi-rank-p Schur channels on M_{2p}(C) constructed with strictly positive rational weights for every odd prime p, together with the closed-form expression 6 - max(mu_1, mu_2) for every strictly positive real probability array at p = 3 and an explicit rational-weight Choi-rank-3 witness attaining mixed-unitary rank 5 at p = 3. Proves 6 tracked compared statements (2 core theorems: 1 unconditional, 1 conditional on CyclicPRootFinite p; plus 4 unconditional supporting statements, i.e., 5 of 6 tracked statements unconditional) in Solution.lean and the SchurMixedUnitaryRank library with zero sorry in Solution.lean and the library, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only. The 5 unconditional tracked statements cover Girard et al.'s Schur-toroidal equivalence, Gauss-sum unimodularity, exact real span dimension (p - 1)^2 + 1 via discrete Fourier inversion, the p = 3 rank formula on the open probability simplex, and the explicit rational-weight rank-5 witness; the general odd-prime core theorem is parameterized solely by the atomic external citation hypothesis CyclicPRootFinite p (U. Haagerup, arXiv:0803.2629, Theorem 3.5). Paired with Zixuan He's upper bound N <= r^2 - r (10.5281/zenodo.25145439), this pins the maximum mixed-unitary rank among Choi-rank-p channels to [p^2 - 2p + 2, p^2 - p] for every odd prime p. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime",
+  "description": "Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization establishing quadratic mixed-unitary rank p^2 - 2p + 2 for Choi-rank-p Schur channels on M_{2p}(C) constructed with strictly positive rational weights for every odd prime p, together with the closed-form expression 6 - max(mu_1, mu_2) for every strictly positive real 2 x 3 probability array at p = 3, where mu_1 and mu_2 count the entries that attain the minimum of each row, and an explicit rational-weight Choi-rank-3 witness attaining mixed-unitary rank 5 at p = 3. Proves 6 tracked compared statements (2 core theorems: 1 unconditional, 1 conditional on CyclicPRootFinite p; plus 4 unconditional supporting statements, i.e., 5 of 6 tracked statements unconditional) in Solution.lean and the SchurMixedUnitaryRank library with zero sorry in Solution.lean and the library, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only. The 5 unconditional tracked statements cover Girard et al.'s Schur-toroidal equivalence, Gauss-sum unimodularity, exact real span dimension (p - 1)^2 + 1 via discrete Fourier inversion, the p = 3 rank formula on the open probability simplex, and the explicit rational-weight rank-5 witness; the general odd-prime core theorem is parameterized solely by the atomic external citation hypothesis CyclicPRootFinite p (U. Haagerup, arXiv:0803.2629, Theorem 3.5). Paired with Zixuan He's upper bound N <= r^2 - r, this places the maximum mixed-unitary rank among Choi-rank-p channels in [p^2 - 2p + 2, p^2 - p] for every odd prime p; the exact maximum at Choi rank 3 is 5 (10.5281/zenodo.25371685). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/schur-mixed-unitary-rank-odd-prime",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
@@ -36,12 +36,12 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://arxiv.org/abs/0803.2629",
+      "identifier": "https://doi.org/10.5281/zenodo.25145438",
       "relation": "references",
       "scheme": "url"
     },
     {
-      "identifier": "https://doi.org/10.5281/zenodo.25145439",
+      "identifier": "https://arxiv.org/abs/0803.2629",
       "relation": "references",
       "scheme": "url"
     },
@@ -67,6 +67,26 @@
     },
     {
       "identifier": "https://doi.org/10.1016/S0747-7171(08)80153-8",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25384486",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25371685",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.13140/RG.2.2.20559.52648",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00454-012-9439-z",
       "relation": "references",
       "scheme": "url"
     }

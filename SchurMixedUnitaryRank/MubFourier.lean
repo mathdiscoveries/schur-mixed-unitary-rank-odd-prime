@@ -5,16 +5,29 @@ Authors: Tyler B. Hughes
 -/
 module
 public import SchurMixedUnitaryRank.SchurToroidal
+public import Mathlib.Algebra.Order.Star.Int
+public import Mathlib.Analysis.RCLike.Lemmas
+public import Mathlib.Analysis.SpecialFunctions.Complex.Log
+public import Mathlib.Data.Nat.Prime.Int
+public import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Module
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Roots of Unity, MUB Gauss Sums, Discrete Fourier Span, Matrix Ranks, and Björck Injection
 
 Proves unconditionally for every odd prime `p`:
-1. `mub_atoms_unimodular` (Theorem 2 — Gauss-sum unimodularity `‖mubAtomVec p t j m‖ = 1`).
+1. `mub_atoms_unimodular` (Theorem 2 — Gauss-sum unimodularity `‖mubAtomVec p t j m‖ = 1` for
+   `1 ≤ t < p`, every `j : ℕ` and every `m : Fin (2 * p)`).
 2. `mub_span_finrank_eq` (Theorem 3 — exact real span dimension `(p - 1)^2 + 1` via the
    discrete Fourier basis `M_{t, d}`).
-3. `mubChannelMatrix_isCorrelation`, `mubChannelMatrix_rank_eq` (Choi rank `p`), and
-   `mubChannelMatrix_opSys_rank_eq` (operator-system dimension `2p - 1`).
+3. `mubChannelMatrix_isCorrelation`, for nonnegative real weights with sum `1`, and, for strictly
+   positive real weights with any sum, `mubChannelMatrix_rank_eq` (the matrix has rank `p`) and
+   `mubChannelMatrix_opSys_rank_eq` (its entrywise product with its conjugate has rank `2p - 1`).
 4. `toroidal_atom_in_range_qFrame` (for all `p : ℕ`; every toroidal atom of `Qᴴ Y Q` lies
    in `range Qᴴ`).
 5. `bjorckMap_is_cyclicPRoot` & `bjorckMap_injective_of_norm_one` (for all `p > 0`; Björck
@@ -920,7 +933,8 @@ lemma mubYMat_conjTranspose (p t j : ℕ) : (mubYMat p t j)ᴴ = mubYMat p t j :
   ext a b
   simp [mubYMat, Matrix.conjTranspose_apply, Matrix.vecMulVec_apply, Pi.star_apply, mul_comm]
 
-/-- The 5-line discrete Fourier matrix `M_{t, d} = (1/p) ∑_j ζ^{-j d} v_{t, j} v_{t, j}^*`. -/
+/-- The `p × p` discrete Fourier matrix `M_{T, D} = (1/p) ∑_j ζ^{-j D} v_{T, j} v_{T, j}^*`, where
+`T = t.val + 1` and `D = d.val + 1`. -/
 noncomputable def fourierMat (p : ℕ) (t d : Fin (p - 1)) : Matrix (Fin p) (Fin p) ℂ :=
   (p : ℂ)⁻¹ • ∑ j : Fin p,
     (zeta p) ^ (-((j.val : ℤ) * ((d.val + 1 : ℕ) : ℤ))) • mubYMat p (t.val + 1) j.val
