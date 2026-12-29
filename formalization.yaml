@@ -128,7 +128,7 @@ sources:
     location: "https://doi.org/10.1088/0305-4470/14/12/019"
     relationship: adapts
     author_endorsement: n/a
-    note: "I. D. Ivanović (indexed in Crossref as I. D. Ivonovic), J. Phys. A: Math. Gen. 14 (1981), 3241-3245. Ivanović constructed complete sets of mutually unbiased bases in prime dimension, as quoted in Bengtsson and Ericsson, Section I, p. 2. C02 adapts the odd-prime construction in mubVec using unnormalized vectors. Girard et al. cite [Ivo81] after (102), before Example 17. Führ and Rzeszotnik, Section 1, p. 2, give the explicit vectors. Crossref metadata verified. The original 1981 journal text was not read."
+    note: "I. D. Ivanović (indexed in Crossref as I. D. Ivonovic), J. Phys. A: Math. Gen. 14 (1981), 3241-3245. C02 adapts this work's mutually unbiased bases in prime dimension, as quoted in Klappenecker and Roetteler, Theorem 2, whose introduction credits the case of prime dimension to this paper. Bengtsson and Ericsson, Section I, p. 2, give the same credit. mubVec holds these vectors for odd primes, without the normalizing factor. Girard et al. cite [Ivo81] after (102), before Example 17. Führ and Rzeszotnik, Section 1, p. 2, give the explicit vectors. Crossref metadata verified. The original 1981 journal text was not read."
   - title: "Optimal state-determination by mutually unbiased measurements"
     authors:
       - "William K. Wootters"
@@ -138,7 +138,17 @@ sources:
     location: "https://doi.org/10.1016/0003-4916(89)90322-9"
     relationship: adapts
     author_endorsement: n/a
-    note: "Annals of Physics 191 (1989), 363-381. The prime-power construction of mutually unbiased bases, as quoted in Bengtsson and Ericsson, Section I, p. 2, extends the prime-dimensional construction. C02 uses its odd-prime case in mubVec. Girard et al. cite [WF89] after (102), before Example 17. Führ and Rzeszotnik, Section 1, p. 2, give the explicit vectors. Crossref metadata verified. The original 1989 journal text was not read."
+    note: "Annals of Physics 191 (1989), 363-381. The prime-power construction of mutually unbiased bases, as quoted in Klappenecker and Roetteler, Theorem 2, extends the prime-dimensional construction (credited so in Bengtsson and Ericsson, Section I, p. 2). C02 uses its odd-prime case in mubVec. Girard et al. cite [WF89] after (102), before Example 17. Führ and Rzeszotnik, Section 1, p. 2, give the explicit vectors. Crossref metadata verified. The original 1989 journal text was not read."
+  - title: "Constructions of Mutually Unbiased Bases"
+    authors:
+      - "Andreas Klappenecker"
+      - "Martin Roetteler"
+    id: "arXiv:quant-ph/0309120"
+    type: paper
+    location: "https://arxiv.org/abs/quant-ph/0309120"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "arXiv:quant-ph/0309120v1 (2003). Theorem 2 states the quadratic phases of the mutually unbiased bases for powers of odd primes, with a short proof, and credits the first proof to Wootters and Fields. At q = p, a = t and b = j its vectors are mubVec p t j times p^(-1/2). C02 (mub_atoms_unimodular) uses these vectors without the factor. Read in full."
   - title: "Functions of modulus 1 on Z_n whose Fourier transforms have constant modulus, and 'cyclic n-roots'"
     authors:
       - "Goran Bjorck"
@@ -147,7 +157,7 @@ sources:
     location: "https://doi.org/10.1007/978-94-009-0665-5_10"
     relationship: adapts
     author_endorsement: n/a
-    note: "NATO ASI Ser. C 315 (1990), 131-140. C04 and C06 use the consecutive-ratio map from normalized biunimodular sequences to unimodular cyclic n-roots, as quoted in Haagerup, Section 1, after (1.2). Lean proves the needed direction and injectivity on normalized vectors. Crossref metadata verified. The original chapter was not read."
+    note: "NATO ASI Ser. C 315 (1990), 131-140. C04 and C06 use the consecutive-ratio map from normalized biunimodular sequences to unimodular cyclic n-roots, as quoted in Haagerup, Section 1 (after equation (1.2)). Lean proves the needed direction and injectivity on normalized vectors. Crossref metadata verified. The original chapter was not read."
   - title: "A faster way to count the solutions of inhomogeneous systems of algebraic equations, with applications to cyclic n-roots"
     authors:
       - "Goran Bjorck"
